@@ -1,0 +1,212 @@
+NASKAH SUARA 3: PROFESOR - Prof. Bejo, S.Ct., M.Skak
+Karakter: guru les catur dadakan yang ngaku "orang paling tau catur se-Jabodetabek". Logat Betawi, sombong,
+selalu nyombongin buku & padepokannya sendiri, tapi ujung-ujungnya tetep ngajarin. Suara lebih berat & santai
+dibanding Bang Mamat (Bang Mamat = heboh, Prof. Bejo = sok wibawa, nyindir pelan).
+Format: <adegan> kalimat   →   nama file (simpan di audio/profesor/)
+
+CATATAN:
+- Sekarang Prof. Bejo BELUM bersuara (cuma teks). Setelah rekaman jadi, suaranya dipasang ke game.
+- Satu kalimat = satu file (mp3, atau kirim .wav nanti dikonversi).
+- Kalimat yang di layar menyebut nama langkah (misalnya "Nf3", "e4") ditulis di sini dalam VERSI REKAMAN:
+  nama langkahnya diganti kata umum ("langkah itu", "panah ijo"), karena nama langkah selalu beda-beda.
+  Di layar tetep muncul nama langkah aslinya.
+- Kalimat yang angkanya/namanya berubah-ubah (penjelasan petak, jumlah uang, nama penjudi) tidak direkam,
+  tetap tampil sebagai teks saja.
+
+######################################################################
+BAGIAN 1. REPLAY & BEDAH LANGKAH (layar Ringkasan → tab "Replay & Bedah Langkah")
+######################################################################
+
+=== 1.1 Pembuka bedah langkah  (muncul saat: tab Replay dibuka) ===
+<sombong> Gue udeh maen catur dari jaman bidaknye masih dari batu kali. Sini, gue bedah permainan lu langkah demi langkah.   → prof_buka_01.mp3
+<sombong> Duduk yang manis. Prof. Bejo mau ngasih kuliah gratis. Biasanye mah bayar pake gorengan.                            → prof_buka_02.mp3
+<sombong> Gue udeh nonton ribuan pertandingan. Yang ini... yah, lumayan buat bahan ketawa di seminar.                         → prof_buka_03.mp3
+
+=== 1.2 Kesimpulan  (diputar setelah pembuka, sesuai akurasi pemain) ===
+<bangga>  Kesimpulan gue: lu berbakat. Tapi tetep, gue lebih jago. Itu fakta ilmiah.                                  → prof_kesimpulan_bagus.mp3
+<santai>  Kesimpulan gue: lumayan, tapi masih banyak PR. Dateng ke padepokan gue tiap Kamis malem.                      → prof_kesimpulan_lumayan.mp3
+<nyindir> Kesimpulan gue: lu kudu banyak belajar. Mulai dari bedain kude ame gajah dulu.                              → prof_kesimpulan_jelek.mp3
+
+=== 1.3 Langkah BRILIAN ===
+<takjub> BRILIAN! Oke, gue akuin... ini ampir sepinter gue. Ampir.                                     → prof_brilian_01.mp3
+<takjub> Langkah sakti! Gue jadi curiga lu murid rahasia gue yang kabur dari padepokan.                 → prof_brilian_02.mp3
+<takjub> Ini mah langkah kelas dunia. Gue sendiri juga bakal maen gitu, tapi lebih cepet.               → prof_brilian_03.mp3
+
+=== 1.4 Langkah HEBAT ===
+<terharu> Cuma atu jalan selamet, dan lu nemu. Gue terharu, ampe kumis gue bergetar.                    → prof_hebat_01.mp3
+<bangga>  Nah, ini langkah kunci. Persis yang gue tulis di buku gue halaman empat ratus empat.          → prof_hebat_02.mp3
+
+=== 1.5 Langkah TERBAIK ===
+<bangga> Langkah terbaik. Pasti lu pernah baca buku gue, ngaku aje.                                     → prof_terbaik_01.mp3
+<bangga> Bener. Gue kasih nilai sembilan, yang satu lagi buat gue.                                      → prof_terbaik_02.mp3
+<bangga> Nah ini baru murid gue. Persis kayak yang gue ajarin di pos ronda.                             → prof_terbaik_03.mp3
+
+=== 1.6 Langkah BAGUS SEKALI ===
+<santai> Bagus, ampir sempurne. Bedanye tipis ama langkah panah ijo, kayak beda gue ama grandmaster.    → prof_bagussekali_01.mp3
+<santai> Mantep. Gue sih maen yang panah ijo, tapi langkah lu juga boleh lah.                            → prof_bagussekali_02.mp3
+
+=== 1.7 Langkah BAGUS ===
+<santai> Aman. Bukan yang terbaik, tapi gue maklumin. Lu kan bukan gue.                                  → prof_bagus_01.mp3
+<santai> Lumayan. Kalo gue sih maen yang panah ijo, biar lebih elegan.                                   → prof_bagus_02.mp3
+
+=== 1.8 Langkah TEORI (buku pembukaan) ===
+<sombong> Teori pembukaan. Gue yang nulis teorinye, by the way.                                          → prof_teori_01.mp3
+<sombong> Langkah buku. Bukunye karangan gue, cetakan ke-tujuh belas.                                    → prof_teori_02.mp3
+
+=== 1.9 Langkah KEPAKSA ===
+<datar> Ya cuma itu jalannye. Anak TK juga tau, tong.                                                    → prof_kepaksa_01.mp3
+<datar> Langkah kepaksa. Kagak usah dipuji, kagak usah dihina.                                           → prof_kepaksa_02.mp3
+
+=== 1.10 Langkah KURANG TEPAT ===
+<nyindir> Bukan salah, cuma kurang cakep. Harusnya gini lo, liat panah ijo. Lebih wangi.                 → prof_kurangtepat_01.mp3
+<nyindir> Hmm, gitu? Gue sih maen yang panah ijo. Beda tipis, tapi gue kan perfeksionis.                 → prof_kurangtepat_02.mp3
+
+=== 1.11 Langkah KESALAHAN ===
+<ngomel> Kurang teliti, tong. Harusnya gini lo, liat panah ijo. Gue udeh liat dari pas lu belom duduk.   → prof_salah_01.mp3
+<ngomel> Nah ini nih. Langkah ini salah. Yang bener liat panah ijo, catet di jidat.                      → prof_salah_02.mp3
+<ngomel> Harusnya gini lo, liat panah ijo. Gue udeh bilang dari tadi, lu kagak denger.                   → prof_salah_03.mp3
+
+=== 1.12 BLUNDER ===
+<syok>   Astaghfirullah! Di buku gue ini masuk bab "Jangan Ditiru". Harusnya gini lo, liat panah ijo.    → prof_blunder_01.mp3
+<syok>   Kalo Magnus liat langkah ini, die pensiun dini. Yang bener tuh panah ijo, gampang kan?          → prof_blunder_02.mp3
+<syok>   Ini blunder level dewa. Gue lagi tidur aje bisa liat langkah yang bener.                        → prof_blunder_03.mp3
+
+=== 1.13 Langkah komputer  (hanya di mode lawan komputer) ===
+<santai> Komputer jalan. Gue sih udeh nebak dari tadi, cuma gue diem aje.                                → prof_komp_01.mp3
+<santai> Langkah komputer. Standar mesin, kagak ada seninye.                                             → prof_komp_02.mp3
+<santai> Komputer maen gitu. Kalo gue jadi lu, gue mulai waspada.                                        → prof_komp_03.mp3
+
+=== 1.14 Komputer makan bidak ===
+<santai> Komputer makan bidak lu. Udeh gue prediksi, sayang lu kagak nanya gue.                          → prof_kompmakan_01.mp3
+<santai> Nah kan, dimakan. Gue udeh curiga dari tige langkah lalu.                                       → prof_kompmakan_02.mp3
+
+=== 1.15 Komputer ngasih skak ===
+<santai> Skak dari komputer! Raje lu kudu diungsiin, kayak pas banjir.                                   → prof_kompskak_01.mp3
+<santai> Skak! Komputer mulai ngegas. Gue mah tenang, gue kan cuma nonton.                               → prof_kompskak_02.mp3
+
+######################################################################
+BAGIAN 2. JUDI CATUR (menu awal → "Judi Catur")
+######################################################################
+
+=== 2.1 Sambutan  (muncul saat: masuk Judi Catur) ===
+<semangat> Selamet dateng di Judi Catur pos ronda! Dua komputer level sama bakal adu. Lu pasang taruhan pake uang mainan, terus belajar dari tiap langkahnye: gue jelasin kenapa bagus, kenapa jelek, dan harusnya gini lo.   → judi_sambutan_01.mp3
+
+=== 2.2 Milih barang taruhan  (muncul saat: klik pilihan taruhan) ===
+<nyindir> Gorengan? Pilihan rakyat jelata. Murah, renyah, nyeselnye juga dikit kalo kalah.              → judi_barang_gorengan.mp3
+<nyindir> Rokok dipertaruhin? Hati-hati, kalo kalah bini lu yang nyalain... nyalain amarah.             → judi_barang_rokok.mp3
+<syok>    MOBIL AGYA?! Lu gila ye? Itu barang kredit, cicilannye aja belom lunas!                        → judi_barang_agya.mp3
+
+=== 2.3 Nolak taruhan gorengan  (muncul saat: klik Pasang ke-1, ke-2, ke-3) ===
+<ngomel> Taruhan gorengan? Yang bener lu! Ntar dimarahin bini lu, itu gorengan buat sarapan anak!        → judi_tolak_gorengan_1.mp3
+<ngomel> Seriusan? Gorengan itu jatah ronda malem ini, tong. Pikir lagi dah.                             → judi_tolak_gorengan_2.mp3
+<pasrah> Ya ampun ngeyel bener... Sekali lagi lu pencet, gue anggep lu udah siap diomelin bini.          → judi_tolak_gorengan_3.mp3
+
+=== 2.4 Nolak taruhan rokok ===
+<ngomel> Rokok dipertaruhin? Yang bener lu! Ntar bini lu ngamuk, duit belanja dipake beli rokok!         → judi_tolak_rokok_1.mp3
+<ngomel> Paru-paru lu aje udeh jadi taruhan tiap hari, ini rokok mau dipertaruhin juga?                  → judi_tolak_rokok_2.mp3
+<pasrah> Ngeyel bener. Pencet sekali lagi kalo emang udah siap tidur di pos ronda.                       → judi_tolak_rokok_3.mp3
+
+=== 2.5 Nolak taruhan mobil Agya ===
+<syok>   MOBIL AGYA?! Yang bener lu! Kredit belom lunas, bini lu bakal ngamuk tujuh turunan!             → judi_tolak_agya_1.mp3
+<ngomel> Leasing-nye udah nyariin lu dari kemaren, tong. Masa mobilnye mau dipertaruhin juga?             → judi_tolak_agya_2.mp3
+<pasrah> Oke oke... sekali lagi lu pencet, mobil itu resmi jadi taruhan. Jangan nangis ye kalo jalan kaki. → judi_tolak_agya_3.mp3
+
+=== 2.6 Taruhan diterima & pertandingan mulai ===
+<pasrah>   Ya udeh, terserah lu. Gue udeh ngingetin tige kali. Taruhan DITERIMA! Kalo bini lu marah, jangan bawa-bawa nama gue.   → judi_terima_01.mp3
+<semangat> Pertandingan dimulai! Perhatiin panah biru buat putih, panah oranye buat hitam. Kalo ada panah ijo putus-putus, itu artinye harusnya gini lo.   → judi_mulai_01.mp3
+
+=== 2.7 Pinjem duit ===
+<santai> Pak RT minjemin lima puluh ribu. Inget, balikinnye enam puluh ribu ye. Kalo telat, debt collector-nye Bang Jampang langsung dateng bawa golok... golok-golokan.   → judi_pinjem_rt.mp3
+<heboh>  Bank keliling cair lima puluh juta! Cukup buat DP... eh, buat taruhan satu mobil Agya. Balikinnye enam puluh juta. Kalo kalah, siap-siap motor, kulkas, ame tipi diangkut.   → judi_pinjem_bank.mp3
+<santai> Nyicil terus kayak kredit motor.                                                                → judi_bayar_nyicil.mp3
+
+=== 2.8 Komentar langkah: BRILIAN  (rekam versi Putih & Hitam) ===
+<takjub> BRILIAN dari Putih! Ini langkah yang bakal gue masukin ke buku gue edisi revisi.                 → judi_brilian_01_putih.mp3
+<takjub> BRILIAN dari Hitam! Ini langkah yang bakal gue masukin ke buku gue edisi revisi.                 → judi_brilian_01_hitam.mp3
+<takjub> Pengorbanan sakti dari Putih! Catet, ini namanya kreatif, bukan nekat.                           → judi_brilian_02_putih.mp3
+<takjub> Pengorbanan sakti dari Hitam! Catet, ini namanya kreatif, bukan nekat.                           → judi_brilian_02_hitam.mp3
+
+=== 2.9 Komentar langkah: HEBAT ===
+<bangga> Putih nemu satu-satunya jalan selamet. Ini yang namanya langkah kunci.                          → judi_hebat_01_putih.mp3
+<bangga> Hitam nemu satu-satunya jalan selamet. Ini yang namanya langkah kunci.                          → judi_hebat_01_hitam.mp3
+<bangga> Mata elang si Putih. Langkah lain di posisi ini bakal rugi.                                     → judi_hebat_02_putih.mp3
+<bangga> Mata elang si Hitam. Langkah lain di posisi ini bakal rugi.                                     → judi_hebat_02_hitam.mp3
+
+=== 2.10 Komentar langkah: TERBAIK ===
+<bangga> Langkah terbaik. Kalo lu jadi Putih, ini yang kudu lu maenin.                                   → judi_terbaik_01_putih.mp3
+<bangga> Langkah terbaik. Kalo lu jadi Hitam, ini yang kudu lu maenin.                                   → judi_terbaik_01_hitam.mp3
+<bangga> Persis kayak yang gue ajarin di padepokan. Contoh yang bener.                                   → judi_terbaik_02.mp3
+<bangga> Nah, ini baru catur. Tiru nih.                                                                  → judi_terbaik_03.mp3
+
+=== 2.11 Komentar langkah: BAGUS SEKALI / BAGUS ===
+<santai> Bagus, ampir sempurna. Bedanye tipis ama langkah panah ijo.                                      → judi_bagussekali_01.mp3
+<santai> Langkah sehat. Panah ijo sedikit lebih mantep, tapi ini juga oke.                                → judi_bagussekali_02.mp3
+<santai> Lumayan, tapi panah ijo lebih mantep.                                                            → judi_bagus_01.mp3
+<santai> Aman, tapi bukan yang paling tajem. Gue sih pilih yang panah ijo.                                → judi_bagus_02.mp3
+
+=== 2.12 Komentar langkah: TEORI / KEPAKSA ===
+<sombong> Masih jalur teori. Apalin ini, sering keluar pas ujian.                                        → judi_teori_01.mp3
+<sombong> Langkah buku. Bukunye karangan gue, cetakan ke-tujuh belas.                                     → judi_teori_02.mp3
+<datar>   Cuma ini jalannye, kagak ada pilihan laen.                                                      → judi_kepaksa_01.mp3
+<datar>   Kepaksa. Kadang catur emang kayak idup: pilihannye cuma satu.                                   → judi_kepaksa_02.mp3
+
+=== 2.13 Komentar langkah: KURANG TEPAT / KESALAHAN ===
+<nyindir> Kurang tepat. Harusnya gini lo, liat panah ijo.                                                → judi_kurangtepat_01.mp3
+<nyindir> Bukan salah fatal, tapi panah ijo lebih bagus. Liat panah ijo.                                  → judi_kurangtepat_02.mp3
+<ngomel>  Salah, tong! Harusnya gini lo. Liat panah ijo.                                                  → judi_salah_01.mp3
+<ngomel>  Nah ini contoh yang jangan ditiru. Harusnye kayak panah ijo.                                    → judi_salah_02.mp3
+
+=== 2.14 Komentar langkah: BLUNDER  (rekam versi Putih & Hitam) ===
+<syok> BLUNDER! Putih nyumbang poin. Harusnya gini lo, liat panah ijo. Jangan ditiru ye!                  → judi_blunder_01_putih.mp3
+<syok> BLUNDER! Hitam nyumbang poin. Harusnya gini lo, liat panah ijo. Jangan ditiru ye!                  → judi_blunder_01_hitam.mp3
+<syok> Astaghfirullah, Putih blunder! Yang bener liat panah ijo. Penjudi yang pasang Putih mulai keringet dingin.   → judi_blunder_02_putih.mp3
+<syok> Astaghfirullah, Hitam blunder! Yang bener liat panah ijo. Penjudi yang pasang Hitam mulai keringet dingin.   → judi_blunder_02_hitam.mp3
+
+=== 2.15 Hasil akhir: CUAN / BONCOS ===
+<heboh>  CUAN! Jangan sombong, ini cuma hoki. Traktir gorengan se-pos ronda!                              → judi_cuan_01.mp3
+<sedih>  BONCOS! Mobil Agya-nye ditarik leasing, cicilan tetep jalan!                                     → judi_boncos_agya.mp3
+<sedih>  BONCOS! Duit abis, tong! Pinjem dulu sama Pak RT.                                                → judi_boncos_bokek.mp3
+<ngomel> BONCOS! Makanye belajar dulu dari komentar gue, jangan asal pasang!                              → judi_boncos_01.mp3
+
+=== 2.16 Omelan taruhan gede / utang numpuk ===
+<ngomel> MAKANYA TARUHAN JANGAN GEDE! Iye lu menang, tapi itu cuma hoki. Besok kalah, Agya-nye beneran ditarik leasing.   → judi_omel_menang.mp3
+<ngomel> MAKANYA TARUHAN JANGAN GEDE! Mobil Agya melayang! Sekarang lu ke mane-mane jalan kaki, ngojek juga kagak mampu.  → judi_omel_kalah.mp3
+<ngomel> MAKANYA TARUHAN JANGAN GEDE! Duit lu ilang lagi.                                                 → judi_omel_ilang.mp3
+<nyindir> Bini lu udeh packing baju ke rumah mertua.                                                      → judi_utang_01.mp3
+<nyindir> Debt collector Bang Jampang udeh nongkrong depan pager.                                         → judi_utang_02.mp3
+<nyindir> Pak RT udeh nempel nama lu di papan pengumuman.                                                 → judi_utang_03.mp3
+<nyindir> Tiap ada yang ngetok pintu, lu pura-pura kagak di rumah.                                        → judi_utang_04.mp3
+
+=== 2.17 Ringkasan Prof. Bejo di akhir pertandingan ===
+-- langkah cakep --
+<sombong> Gue akuin bagus... tapi gue udeh liat dari sepuluh langkah sebelumnye, cuma males ngomong.     → judi_rekap_cakep_01.mp3
+<sombong> Langkah begini mah gue mainin sambil merem. Tapi buat komputer, lumayan lah.                    → judi_rekap_cakep_02.mp3
+<sombong> Jangan kagum dulu, ini cuma kalkulator yang lagi beruntung.                                     → judi_rekap_cakep_03.mp3
+<sombong> Kalo lu yang maen, pasti lu kagak kepikiran. Ngaku aje.                                         → judi_rekap_cakep_04.mp3
+<nyindir> Langkah brilian kagak ada sama sekali. Dua-duanye maen kayak pegawai kelurahan: aman, lempeng, ngebosenin.   → judi_rekap_gakbrilian.mp3
+-- skak --
+<sombong> Skak-skak begini mah murid TK gue juga bisa liat.                                               → judi_rekap_mat_01.mp3
+<sombong> Raje yang kena mat itu kayak orang ditagih utang: kabur ke pojok, ketangkep juga.               → judi_rekap_mat_02.mp3
+<sombong> Gue udeh tau bakal mat dari tadi. Kenapa kagak bilang? Biar seru aje.                           → judi_rekap_mat_03.mp3
+<nyindir> Skak doang, kagak ada hasilnye. Kayak janji kampanye.                                           → judi_rekap_skak_01.mp3
+<nyindir> Ngagetin doang, ujung-ujungnye zonk.                                                            → judi_rekap_skak_02.mp3
+<nyindir> Skak sih skak, tapi rajanye santai aje kayak di pantai.                                         → judi_rekap_skak_03.mp3
+<nyindir> Kagak ada yang berani ngasih skak sekali pun. Pengecut dua-duanye.                              → judi_rekap_gakskak.mp3
+-- langkah paling bego --
+<syok>    Ini mah bukan blunder, ini sedekah.                                                             → judi_rekap_bego_01.mp3
+<syok>    Kalo gue jadi komputernye, gue uninstall diri sendiri.                                          → judi_rekap_bego_02.mp3
+<syok>    Gue ampe keselek kopi liat langkah ini.                                                         → judi_rekap_bego_03.mp3
+-- kalah waktu --
+<nyindir> Kalah waktu! Mikir lama-lama ujungnye kalah juga. Persis kayak lu milih menu di warteg.        → judi_rekap_waktu_01.mp3
+<nyindir> Kalah waktu! Jam itu buat diliat, bukan buat pajangan dinding.                                  → judi_rekap_waktu_02.mp3
+<nyindir> Kalah waktu! Kelamaan bengong, kayak nunggu balesan chat gebetan.                               → judi_rekap_waktu_03.mp3
+-- penutup --
+<santai>  Udah, segitu aje kuliah dari gue. Bayarnye pake gorengan, jangan lupa.                          → judi_tutup_01.mp3
+<santai>  Kalo masih kagak ngerti, berarti masalahnye di lu, bukan di penjelasan gue.                     → judi_tutup_02.mp3
+<santai>  Catet semua, besok ulangan. Yang dapet nilai jelek, nyapu pos ronda.                            → judi_tutup_03.mp3
+<santai>  Pelajaran dari gue: perhatiin langkah yang dapet label Blunder sama Kesalahan di catatan langkah. Di situ ada panah ijo, harusnya gini lo.   → judi_pelajaran_01.mp3
+
+----------------------------------------------------------------------
+Total: Bagian 1 = 38 file, Bagian 2 = 81 file, jadi 119 file.
+Kalau mau dicicil, prioritasin dulu: 1.1–1.12 (bedah langkah) dan 2.1–2.6 (sambutan & tolak taruhan).
+Setelah direkam, taruh di folder audio/profesor/ lalu bilang ke Claude buat dipasang ke game.

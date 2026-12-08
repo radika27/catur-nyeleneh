@@ -1,0 +1,61 @@
+NASKAH REKAMAN BARU - KOMENTATOR Bang Mamat (logat Betawi)
+Semua kalimat di bawah ini DIUCAPKAN di game, tapi belum ada rekamannya (masih pakai suara browser/robot).
+Format: <adegan> kalimat   →   nama file per kalimat (simpan di audio/komentator/)
+Bacakan PERSIS sesuai teks, karena game mencocokkan rekaman dengan teks kalimatnya.
+Satu kalimat = satu file. Format mp3 (atau kirim .wav, nanti dikonversi).
+
+======================================================================
+BAGIAN A. MODE DUEL 2 PEMAIN (fitur baru: lawan teman di 1 HP)
+======================================================================
+
+=== A1. Duel dimulai  (muncul saat: duel 2 pemain baru dimulai) ===
+<semangat> Duel antar-warge dimulai! Yang kalah kagak bisa nyalahin mesin, tong.        → duo_mulai_01.mp3
+<semangat> Satu HP berdua, kayak sepiring nasi uduk dibagi due. Gas!                     → duo_mulai_02.mp3
+<semangat> Warge lawan warge! Penonton di pos ronda udeh siap taruhan kacang.            → duo_mulai_03.mp3
+<semangat> Duel dimulai! Jangan berantem beneran ye, ini cuma catur.                     → duo_mulai_04.mp3
+
+=== A2. Oper HP / ganti giliran  (muncul saat: sesekali, waktu papan muter ke pemain berikutnya) ===
+<santai> Oper HP-nye, giliran lawan!                                                     → duo_oper_01.mp3
+<santai> Gantian, tong! Jangan ngintip mulu.                                             → duo_oper_02.mp3
+<santai> Sekarang giliran sebelah. Kasih HP-nye, jangan dipegangin terus.                → duo_oper_03.mp3
+<santai> Ayo oper, kayak oper bola di lapangan RT!                                       → duo_oper_04.mp3
+
+=== A3. Skakmat di duel  (muncul saat: salah satu pemain menang skakmat; nama pemenang tampil di layar, tidak diucapkan) ===
+<heboh> SKAKMAT! Yang menang boleh belagu, yang kalah traktir gorengan.                  → duo_skakmat_01.mp3
+<heboh> SKAKMAT! Raje lawan tumbang kayak tenda kondangan ketiup angin.                  → duo_skakmat_02.mp3
+<heboh> SKAKMAT! Duel warge kelar, juaranye udeh ketauan.                                → duo_skakmat_03.mp3
+<heboh> SKAKMAT! Yang kalah jangan ngambek, besok tanding lagi di pos ronda.             → duo_skakmat_04.mp3
+
+=== A4. Waktu habis di duel  (muncul saat: jam salah satu pemain habis) ===
+<heboh> WAKTU ABIS! Kelamaan mikir, bendera jatoh duluan.                                → duo_waktuhabis_01.mp3
+<heboh> WAKTU ABIS! Bengong kelamaan, lawannye menang gratis.                            → duo_waktuhabis_02.mp3
+
+=== A5. Nyerah di duel  (muncul saat: pemain menyerah. Rekaman "DASAR FUFU FAFA!" yang sudah ada diputar dulu, lalu disambung SATU kalimat ini) ===
+<ngeledek> Bendera putih berkibar! Duel warge kelar sebelom waktunye.                    → duo_nyerah_01.mp3
+<ngeledek> Nyerah ame tetangge sendiri? Malu bener dah ame satu RT.                      → duo_nyerah_02.mp3
+<ngeledek> Kabur dari duel, kayak ditagih utang ame tetangge.                            → duo_nyerah_03.mp3
+
+=== A6. Mundur sebelum ada langkah  (muncul saat: tombol Mundur dipencet padahal belum ada yang jalan) ===
+<santai> Mau mundur ke mane? Belom ade yang jalan, bang.                                  → duo_sistem_01.mp3
+
+======================================================================
+BAGIAN B. KALIMAT LAMA YANG BELUM ADA REKAMANNYA
+======================================================================
+
+=== B1. Sapaan awal  (muncul saat: game pertama kali dibuka, sebelum pilih lawan) ===
+<semangat> Assalamualaikum warge! Pilih level lawan dulu, abis entu gas maen.            → buka_06.mp3
+
+=== B2. Lawan kembaran diri sendiri  (muncul saat: main lawan "Kembaran" dari file PGN)
+    Kalimatnya dipotong 2, karena di tengahnya ada nama & Elo yang beda-beda (ditampilkan di layar saja).
+    Rekam potongan 1 dan potongan 2 sebagai file terpisah. ===
+<nantang> Lu bakal ngelawan kembaran lu sendiri!                                         → kembaran_01a.mp3
+<nantang> Opening sama persis kayak lu. Siape yang lebih bego, kite liat dah.            → kembaran_01b.mp3
+
+=== B3. Lawan kembaran pemain terkenal  (muncul saat: main lawan Kembaran Hikaru Nakamura / Magnus Carlsen. Dipotong 2 seperti B2) ===
+<nantang> Waduh, lu nantangin kembaran!                                                  → kembaran_02a.mp3
+<nantang> Opening-nye dicomot dari game aslinye. Berdoa dulu dah, tong.                  → kembaran_02b.mp3
+
+----------------------------------------------------------------------
+Total: 18 kalimat duel + 5 kalimat lama = 23 file.
+Setelah direkam, taruh file-nya di folder audio/komentator/ lalu bilang ke Claude,
+nanti didaftarkan ke game supaya suara browser diganti rekaman Bang Mamat.
