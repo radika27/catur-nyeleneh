@@ -293,7 +293,7 @@ body.shakeall{animation:shake2 .6s}
 .wallet{margin-left:auto;background:#1d2a1a;border:1px solid #3f7a35;color:#b8f5a6;border-radius:20px;padding:6px 14px;font-weight:800}
 .wallet .utang{color:#ff9d9d}
 .judi-main{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;align-items:flex-start}
-.judi-left{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.judi-left{display:flex;flex-direction:column;gap:6px;align-items:stretch;width:min-content;min-width:0}
 .j-strip{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:14px;transition:.25s}
 .j-strip.turn{background:linear-gradient(135deg,#ffe066,#ffc83d);color:#2a1c00}
 .j-strip{display:flex;align-items:center;gap:8px}
@@ -326,7 +326,7 @@ body.shakeall{animation:shake2 .6s}
 .j-btns{display:flex;gap:8px;margin-bottom:8px}.j-btns .btn{flex:1}
 .j-btns .btn:disabled{opacity:.4;cursor:not-allowed}
 .j-warn{color:#ff8f8f;font-weight:800;margin:0 0 8px}
-.j-npcbox{margin-top:10px}.j-npcbox .j-sec{margin:0}
+.j-npcbox{margin-top:10px}.j-profbox{margin-top:4px}.j-npcbox .j-sec{margin:0}
 .j-npc{max-height:150px;overflow:auto;display:flex;flex-direction:column;gap:3px}
 .j-npc div{display:grid;grid-template-columns:1fr 64px 150px;gap:6px;background:var(--panel2);border-radius:8px;padding:4px 8px}
 .j-npc .s{font-weight:800;font-size:11px;text-align:center;border-radius:10px}
@@ -473,7 +473,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
   .wallet{margin-left:0;font-size:13px}
   .judi-main{gap:12px}
   .judi-left{width:100%;align-items:center}
-  .j-strip,.j-viewbar,.j-ctrl{width:100%}
+  .j-strip,.j-viewbar,.j-ctrl,.j-npcbox,.j-profbox{width:100%;box-sizing:border-box}
   .j-board-frame{--rs:min(calc(100vw - 32px),560px);box-shadow:0 0 0 3px #2a2f40,0 10px 30px rgba(0,0,0,.5)}
   .j-npc div{grid-template-columns:1fr 52px auto}
   .matchtime,.fsbtn{white-space:nowrap}
@@ -682,16 +682,16 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
         <div class="seg" id="jSpeed"><button data-v="4000">🐢 Pelan</button><button data-v="2000" class="on">🚶 Sedang</button><button data-v="600">🏎️ Ngebut</button></div>
       </div>
       <div class="j-npcbox" id="jNpcBox"></div>
-    </div>
-    <div class="judi-right">
-      <div class="j-betinfo" id="jBetInfo" hidden></div>
-      <div id="jSetup"></div>
-      <div class="prof">
+      <div class="prof j-profbox">
         <div class="prof-head"><span class="prof-ava" id="jProfAva">🧐</span><div><b>Prof. Bejo, S.Ct., M.Skak</b><small>Komentator & guru les catur dadakan</small></div></div>
         <div class="prof-verdict" id="jVerdict"></div>
         <div class="prof-text" id="jText"></div>
         <div class="rp-legend"><span><i style="background:#4da3ff"></i>langkah putih</span><span><i style="background:#ff9d1a"></i>langkah hitam</span><span><i style="background:#2ee66b"></i>harusnya gini lo</span></div>
       </div>
+    </div>
+    <div class="judi-right">
+      <div class="j-betinfo" id="jBetInfo" hidden></div>
+      <div id="jSetup"></div>
       <button class="btn primary" id="jAgain" hidden>🔁 Main Lagi</button>
       <h4 class="mh">📜 Catatan Langkah</h4><div class="moves rp-moves" id="jMoves"></div>
     </div>
