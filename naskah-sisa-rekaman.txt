@@ -1,0 +1,49 @@
+NASKAH SISA REKAMAN - KOMENTATOR Bang Mamat (logat Betawi)
+Kalimat-kalimat ini di game masih pakai suara komputer/browser.
+Format: <adegan> kalimat
+Saran nama file rekaman ditulis di judul tiap bagian.
+
+=== 1. UNDO  (nama file: UNDO.wav | muncul saat: Pemain tekan tombol Mundur. Kalimat pertama selalu diputar dulu, lalu disambung SATU kalimat lain) ===
+<ngakak> YEHH CUPU BANGET DAH LU!
+<ngakak> Mundur? Idup aje kagak bisa di-undo, tapi catur mah boleh dah.
+<ngakak> Oke, kite pura-pura tadi kagak kejadian ape-ape.
+<ngakak> Mesin waktu diaktifin. Jangan bilang Doraemon ye.
+<ngakak> Undo mulu, kayak ngetik chat ke gebetan.
+<ngakak> Mundur lagi? Kayak motor mogok di tanjakan.
+<ngakak> Langkah lu ditarik kayak kebijakan yang diprotes netizen.
+
+=== 2. Mau nyerah  (nama file: Mau nyerah.wav | muncul saat: Kotak konfirmasi nyerah muncul) ===
+<ngeledek> Mundur kek wapres itu ye?
+
+=== 3. Batal nyerah  (nama file: Batal nyerah.wav | muncul saat: Pemain pilih lanjut main) ===
+<bangga> Nah gitu dong! Jagoan Betawi kagak kabur kayak ditagih utang.
+
+=== 4. Sudah nyerah  (nama file: Sudah nyerah.wav | muncul saat: Pemain resmi menyerah. Kalimat pertama selalu diputar dulu, lalu disambung SATU kalimat lain) ===
+<ngeledek> DASAR FUFU FAFA!
+<ngeledek> Bendera putih berkibar, harge diri ikut terbang.
+<ngeledek> Kabur dari medan perang kayak ditagih iuran kas.
+<ngeledek> Lu nyerah. Komputer langsung bikin pengumuman di grup WA RT.
+<ngeledek> Nyerah tanpa syarat. Bidak-bidak lu kecewa berat, bang.
+
+=== 5. Menang skakmat  (nama file: Menang skakmat.wav | muncul saat: Pemain menang) ===
+<heboh> SKAKMAT! Komputer resmi minta maap ame keluarganye
+<heboh> SKAKMAT! Lu pantes dapet tumpeng ame piagem kelurahan!
+<heboh> SKAKMAT! Komputer langsung uninstall dirinye sendiri.
+<heboh> SKAKMAT! Nama lu bakal diumumin di toa masjid.
+
+=== 6. Kalah skakmat  (nama file: Kalah skakmat.wav | muncul saat: Pemain kalah) ===
+<sedih> SKAKMAT! Raje lu wafat dengan kagak terhormat. Coba lagi, jagoan.
+<sedih> SKAKMAT! Komputer joget TikTok di atas papan.
+<sedih> SKAKMAT! Raje lu tumbang kayak tiang listrik kena layangan.
+<sedih> SKAKMAT! Sabar, kalah itu menang yang ketunde... lama bener.
+
+=== 7. Waktu habis  (nama file: Waktu habis.wav | muncul saat: Jam habis (kalimat 1 = pemain menang, kalimat 2 = pemain kalah)) ===
+<heboh> WAKTU ABIS! Komputer kelamaan mikir kayak nungguin ojol pas ujan. Lu menang, bang!
+<heboh> WAKTU ABIS! Lu kelamaan mikir, kayak milih menu di warteg. Kalah dah lu.
+
+=== 8. Kalimat sistem  (nama file: Kalimat sistem.wav | muncul saat: Pemain klik tombol di saat yang salah, dan tes suara) ===
+<santai> Sabar napa, belom giliran lu. Orang sabar disayang komputer.
+<santai> Sabar, komputer lagi mikir. Jangan diganggu, ntar ngambek die.
+<santai> Mau mundur ke mane? Jalan aje belom, bang.
+<santai> Game-nye udeh kelar, mau nyerah ke siape lagi? Ke keadaan?
+<santai> Tes tes, atu due tige. Bang Mamat siap ngomentarin, tong!

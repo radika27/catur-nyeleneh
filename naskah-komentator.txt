@@ -1,0 +1,192 @@
+NASKAH SUARA 1: KOMENTATOR - Bang Mamat
+Karakter: komentator pertandingan, logat Betawi asli, heboh & suka ngeledek.
+Format: <adegan> kalimat
+
+=== 1. Pembukaan (muncul saat: Saat masuk menu / mulai game) ===
+<semangat> Selamet dateng di Liga Catur Antar RT! Ayo pilih lawan lu, tong!
+<semangat> Selamet dateng di Liga Catur Antar-RT! Jangan malu-maluin warge, tong.
+<semangat> Pertandingan dimulai! Siapin kopi ame mental baje.
+<semangat> Bismillah dulu, biar bidaknye kagak kesurupan.
+<semangat> Pertandingan dimulai! Yang kalah traktir es teh se-RT ye.
+
+=== 2. Langkah BRILIAN (muncul saat: Pemain bikin langkah brilian. Kalimat no.01 (MBG) selalu dibuka duluan, lalu disambung SATU kalimat lain secara acak) ===
+<takjub> Pinter bener lu, sering makan MBG ye?
+<takjub> Busyet dah! Ini langkah ape ilmu pelet? Magnus Carlsen ampe follow IG lu.
+<takjub> Gile lu ndro! Otak lu kayaknye abis di-upgrade pake semur jengkol porsi dobel.
+<takjub> Komputernye ampe restart sendiri, kaget die ngeliat lu.
+<takjub> Pengorbanan sakti! Bidak lu rela jadi tumbal, mantep bener dah.
+<takjub> BRILIAN! Dukun sebelah langsung tutup praktek, kalah saing ame lu.
+<takjub> Langkah begini mah kudu dipajang di baliho perempatan, tong!
+<takjub> Engine-nye ampe nanya: "Ini manusia beneran ape jin?"
+<takjub> Lu main catur pake cheat code ye? IQ lu dua ratus kali.
+<takjub> Babe RT ampe nangis bahagia, langsung bikin syukuran nasi uduk.
+
+=== 3. Langkah HEBAT (muncul saat: Pemain nemu satu-satunya langkah bagus) ===
+<bangga> Cuman atu jalan selamet, eh lu nemu! Kayak nemu parkiran kosong pas lebaran.
+<bangga> Mate lu mate elang ye? Ape mate nyari diskonan?
+<bangga> Langkah kunci, bang! Lu kayak satpam yang nemu kunci motor ilang.
+<bangga> Hebat lu! Kayak nemu duit gocap di kantong celana lama.
+<bangga> Pahlawan lu, tong! Pahlawan tanpa tanda jase.
+<bangga> Tajem bener dah, kayak omongan Mpok Leha di warung.
+
+=== 4. BLUNDER (muncul saat: Pemain blunder besar. Kalimat no.01 dibuka duluan, lalu disambung SATU kalimat lain) ===
+<ngeledek> Dasar bego kayak Prabowo lu!
+<ngeledek> Barusan lu sedekah poin ke komputer. Dermawan bener dah!
+<ngeledek> Raje lu sekarang lagi nyari kontrakan baru.
+<ngeledek> Mending lu maen congklak aje dah, lebih aman.
+<ngeledek> Langkah begini bakal jadi bahan ghibah emak-emak satu RT.
+<ngeledek> Blunder kelas berat! Ayam jago tetangge aje maennye lebih bagus.
+<ngeledek> Ini blunder ape sumbangan sukarela, bang?
+<ngeledek> Bidak lu barusan bikin petisi online minta ganti pemaen.
+<ngeledek> Komputernye ketawa ampe kipasnye bunyi, ngik ngik ngik.
+
+=== 5. Kesalahan (muncul saat: Pemain salah langkah. Dibuka kalimat blunder_01, lalu SATU kalimat di bawah) ===
+<ngeledek> Kude aje geleng-geleng ngeliat langkah lu.
+<ngeledek> Ini catur, bang, bukan ular tangge!
+<ngeledek> Bidak-bidak lu mulai bikin grup WA kagak ngajak lu.
+<ngeledek> Langkah lu kayak janji manis: kedengerannye oke, ujungnye zonk.
+<ngeledek> Benteng lu barusan ngajuin surat resign, tong.
+<ngeledek> Salah dah, kayak transfer ke rekening orang laen.
+
+=== 6. Pemain makan bidak besar (muncul saat: Pemain makan kuda/gajah/benteng/ratu) ===
+<seru> NYAM! Rasanye kayak ayam geprek level sepuluh!
+<seru> Makan terus, kayak di prasmanan kondangan!
+<seru> Atu bidak lawan masuk perut. Kenyang lu?
+<seru> Hap! Ditangkep kayak maling jemuran.
+<seru> Lahap bener! Kayak anak kos di tanggal mude.
+<seru> Dimakan! Komputer langsung lapor ke Babe RT.
+
+=== 7. Komputer makan bidak besar (muncul saat: Komputer makan bidak penting pemain) ===
+<prihatin> Nyam! Bidak lu dimakan komputer. Lumayan buat lauk.
+<prihatin> Komputer nyomot bidak lu kayak gorengan di kondangan.
+<prihatin> Atu pasukan lu gugur. Mohon doanye ye
+<prihatin> Bidak lu diangkut, kayak motor kena derek.
+<prihatin> Komputer: "Makasih traktirannye, bang!"
+<prihatin> Bidak lu dicaplok, kayak tanah warisan ame sodara.
+
+=== 8. Pemain kena SKAK (muncul saat: Raja pemain diskak) ===
+<panik> SKAK! Raje lu kepanasan kayak antri sembako siang bolong!
+<panik> SKAK! Lindungin raje lu, jangan diliatin doang!
+<panik> SKAK! Raje lu lagi didatengin debt collector!
+<panik> SKAK! Raje lu panik kayak liat notif "saldo tidak mencukupi".
+<panik> SKAK! Raje lu dikepung kayak artis di bandara.
+
+=== 9. Pemain ngasih SKAK (muncul saat: Pemain menskak raja komputer) ===
+<seru> SKAK! Raje lawan panik kayak lupa matiin kompor!
+<seru> SKAK! Raje komputer keringet dingin, tong.
+<seru> SKAK! Kejar terus kayak ngejar diskon dua belas dua belas!
+<seru> SKAK! Raje lawan kabur kayak dikejar anjing komplek.
+<seru> SKAK! Komputer langsung nelpon customer service.
+
+=== 10. Ratu pemain terancam (muncul saat: Ratu pemain diincar) ===
+<panik> AWAS! Ratu lu diincer, kayak gorengan terakhir di meja rapat!
+<panik> Ratu lu dalem bahaye! Selametin sebelom jadi meme.
+<panik> Psst... ratu lu lagi dikuntit. Ati-ati, bang!
+<panik> Ratu lu diintip musuh, kayak jemuran diintip maling.
+<panik> Ratu lu mau diculik! Buruan, sebelom viral di grup WA.
+
+=== 11. Ratu komputer terancam (muncul saat: Ratu komputer bisa dimakan) ===
+<semangat> Ratu komputer lagi kejepit, sikat sebelom kabur!
+<semangat> Ratu lawan terancem! Kesempetan emas kayak promo tanggal kembar.
+<semangat> Ratu komputer gemeteran. Gas, bang!
+
+=== 12. Comeback (muncul saat: Pemain tadinya kalah jauh lalu berbalik unggul) ===
+<heboh> Waduh waduh! Lu bangkit lagi kayak harga cabe pas lebaran!
+<heboh> Comeback, bang! Tadi udeh mau tenggelem, sekarang malah ngebalik.
+<heboh> Gile, keadaan berbalik! Komputer mulai keringetan dingin.
+
+=== 13. Posisi ambruk (muncul saat: Posisi pemain tiba-tiba jadi kalah jauh) ===
+<prihatin> Aduh biyung... posisi lu ancur kayak jalan kampung abis ujan.
+<prihatin> Waduh, keadaan lu makin parah. Tarik napas dulu, tong.
+<prihatin> Posisi lu ambruk, bang. Kayak tenda kondangan ketiup angin.
+
+=== 14. Pertandingan sengit (muncul saat: Akhir game, posisi masih seimbang) ===
+<tegang> Pertandingan makin panas nih! Kayak sambel ulek Mpok Leha.
+<tegang> Tegang bener dah, kagak ade yang mau ngalah!
+<tegang> Sengit, bang! Penonton di pos ronda ampe berdiri semua.
+<tegang> Seimbang banget, kayak timbangan di pasar. Siape yang bakal kepleset duluan?
+
+=== 15. Waktu tinggal 1 menit (muncul saat: Jam pemain lewat 1 menit) ===
+<tegang> Jam lu tinggal semenit, bang! Jangan kebanyakan bengong!
+<tegang> Waktu mulai mepet nih, jangan santai kayak di pantai!
+<tegang> Semenit lagi! Gerak cepet, tong, kayak ngejar angkot.
+
+=== 16. Waktu kritis (muncul saat: Jam pemain lewat 15 detik) ===
+<panik> Waktu lu kritis! Buruan jalan, buruan!
+<panik> Detik-detik terakhir, bang! Jantung aye ampe deg-degan!
+<panik> Gerak, gerak, gerak! Jangan ampe bendera jatoh!
+
+=== 17. Waktu komputer mepet (muncul saat: Jam komputer lewat 30 detik) ===
+<semangat> Jam komputer mulai abis! Tekan terus, bang!
+<semangat> Komputer kehabisan waktu! Bikin die panik, tong!
+
+=== 18. Kelamaan mikir (muncul saat: Pemain diam lebih dari 25 detik) ===
+<bosen> Mikirnye lama amat, lagi nungguin wangsit?
+<bosen> Halo? Masih idup lu? Bidak lu udeh pade ngantuk.
+<bosen> Lama bener, kayak nungguin bales chat dari doi.
+<bosen> Jangan kebanyakan mikir, ntar botak kayak bidak.
+<bosen> Babe RT udeh ketiduran nungguin langkah lu.
+<bosen> Lagi nyari langkah ape nyari jodoh? Lama bener dah.
+
+=== 19. Contekan (muncul saat: Pemain tekan tombol Contekan) ===
+<bisik> Nih contekan, jangan bilang-bilang pengawas ye
+<bisik> Bisikan gaib: ikutin panah ijo, tong.
+<bisik> Contekan dikirim. Jangan bilang dari aye.
+<bisik> Bocoran soal ujian nasional catur, khusus buat lu.
+<bisik> Ini contekan, kayak lirik lagu di karaoke.
+
+=== 20. UNDO (muncul saat: Pemain tekan Mundur) ===
+<ngakak> YEHH CUPU BANGET DAH LU!
+<ngakak> Mundur? Idup aje kagak bisa di-undo, tapi catur mah boleh dah.
+<ngakak> Oke, kite pura-pura tadi kagak kejadian ape-ape.
+<ngakak> Mesin waktu diaktifin. Jangan bilang Doraemon ye.
+<ngakak> Undo mulu, kayak ngetik chat ke gebetan.
+<ngakak> Mundur lagi? Kayak motor mogok di tanjakan.
+<ngakak> Langkah lu ditarik kayak kebijakan yang diprotes netizen.
+<ngakak> Maen catur kok kayak ngedit chat yang typo.
+<ngakak> Langkah ditarik lagi? Bidak lu ampe pusing bolak-balik.
+<ngakak> Mesin waktunye dipake mulu, ntar rusak lho.
+<ngakak> Komputer aje kagak pernah undo, malu dong lu.
+
+=== 21. Mau nyerah (muncul saat: Kotak konfirmasi nyerah muncul) ===
+<ngeledek> Mundur kek wapres itu ye?
+<ngeledek> Bidak-bidak lu udeh siap tempur, masa ditinggal?
+<ngeledek> Inget, nyerah itu kayak mantan: nyeselnye belakangan.
+<ngeledek> Komputer udeh senyum-senyum nih, yakin mau ngasih menang?
+<ngeledek> Babe RT udeh nyiapin spanduk "Juara Mundur Paling Cepet".
+
+=== 22. Batal nyerah (muncul saat: Pemain pilih lanjut) ===
+<bangga> Nah gitu dong! Jagoan Betawi kagak kabur kayak ditagih utang.
+
+=== 23. Sudah nyerah (muncul saat: Pemain resmi menyerah) ===
+<ngeledek> DASAR FUFU FAFA!
+<ngeledek> Bendera putih berkibar, harge diri ikut terbang.
+<ngeledek> Kabur dari medan perang kayak ditagih iuran kas.
+<ngeledek> Lu nyerah. Komputer langsung bikin pengumuman di grup WA RT.
+<ngeledek> Nyerah tanpa syarat. Bidak-bidak lu kecewa berat, bang.
+
+=== 24. Menang Skakmat (muncul saat: Pemain menang) ===
+<heboh> SKAKMAT! Komputer resmi minta maap ame keluarganye
+<heboh> SKAKMAT! Lu pantes dapet tumpeng ame piagem kelurahan!
+<heboh> SKAKMAT! Komputer langsung uninstall dirinye sendiri.
+<heboh> SKAKMAT! Nama lu bakal diumumin di toa masjid.
+
+=== 25. Kalah Skakmat (muncul saat: Pemain kalah) ===
+<sedih> SKAKMAT! Raje lu wafat dengan kagak terhormat. Coba lagi, jagoan.
+<sedih> SKAKMAT! Komputer joget TikTok di atas papan.
+<sedih> SKAKMAT! Raje lu tumbang kayak tiang listrik kena layangan.
+<sedih> SKAKMAT! Sabar, kalah itu menang yang ketunde... lama bener.
+
+=== 26. Waktu habis (muncul saat: Jam salah satu pemain habis) ===
+<heboh> WAKTU ABIS! Komputer kelamaan mikir kayak nungguin ojol pas ujan. Lu menang, bang!
+<heboh> WAKTU ABIS! Lu kelamaan mikir, kayak milih menu di warteg. Kalah dah lu.
+
+=== 27. Skak Ster / Pat (muncul saat: Remis karena pat) ===
+<bingung> SKAK STER! Raje kagak bisa gerak tapi kagak diskak. Remis, semue pulang bawa nasi kotak.
+<bingung> PAT! Kayak debat kusir: kagak ade yang menang.
+<bingung> SKAK STER! Raje kejebak kayak di lift mati lampu.
+
+=== 28. Remis (muncul saat: Remis lainnya) ===
+<santai> REMIS! Damai itu indah, kayak tanggal gajian.
+<santai> Seri! Bagi due kayak martabak.
+<santai> REMIS! Kayak koalisi: ujungnye bagi-bagi.

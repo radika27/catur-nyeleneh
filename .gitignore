@@ -1,0 +1,7 @@
+# Pengaturan lokal Claude
+.claude/
+
+# File sistem
+desktop.ini
+Thumbs.db
+.DS_Store

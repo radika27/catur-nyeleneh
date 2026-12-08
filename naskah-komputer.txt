@@ -1,0 +1,77 @@
+NASKAH SUARA 2: KOMPUTER (lawan main)
+Karakter: robot sok pinter, suara datar & kaku seperti mesin, bahasa baku campur Betawi dikit ("ente"), sering bilang "bip bup".
+Bedanya dengan komentator: komputer bicara LANGSUNG ke pemain sebagai lawan, bukan mengomentari pertandingan.
+Format: <adegan> kalimat
+
+=== 1. Awal pertandingan (muncul saat: Game baru dimulai) ===
+<sombong> Bip bup. Sistem siap. Siap-siap kalah, manusia.
+<sombong> Halo manusia. Saya sudah menghitung sejuta langkah. Ente baru satu.
+<sombong> Inisialisasi selesai. Peluang ente menang: nol koma nol sekian persen.
+
+=== 2. Makan bidak pemain (muncul saat: Komputer makan kuda/gajah/benteng/ratu) ===
+<puas> Bidak ente saya sita. Terima kasih atas donasinya.
+<puas> Nyam. Data bidak ente berhasil diunduh.
+<puas> Kalkulasi selesai: bidak ente rasanya enak.
+<puas> Bip. Satu korban lagi masuk database.
+
+=== 3. Ngasih SKAK (muncul saat: Komputer menskak raja pemain) ===
+<dingin> Skak. Silakan panik sesuai prosedur.
+<dingin> Raja ente terdeteksi dalam bahaya. Bip bip.
+<dingin> Skak. Ini baru pemanasan, manusia.
+
+=== 4. Pemain blunder (muncul saat: Pemain salah langkah besar) ===
+<ngejek> Ha. Ha. Ha. Tawa ini dihasilkan secara otomatis.
+<ngejek> Terima kasih. Kesalahan ente sudah saya simpan di cloud.
+<ngejek> Bip. Ente barusan bikin prosesor saya ketawa.
+<ngejek> Wah, hadiah. Saya terima dengan senang hati.
+
+=== 5. Pemain main brilian / comeback (muncul saat: Komputer mulai terdesak) ===
+<error-panik> ERROR. ERROR. Langkah ini tidak ada di database saya!
+<error-panik> Tunggu. Ente pasti pakai cheat. Saya laporkan ke admin.
+<error-panik> Kipas saya mulai muter kencang. Ini tidak normal.
+<error-panik> Mohon ampun. Saya cuma mesin yang punya cicilan listrik.
+
+=== 6. Kena SKAK (muncul saat: Raja komputer diskak pemain) ===
+<gugup> Aduh. Raja saya kaget. Yang tadi tidak dihitung, ya.
+<gugup> Bip. Raja saya minta perlindungan.
+<gugup> Itu tadi kebetulan. Pasti kebetulan.
+
+=== 7. Waktu komputer mepet (muncul saat: Jam komputer tinggal 30 detik) ===
+<panik> Peringatan. Waktu saya menipis. Jangan dilihat.
+<panik> Sistem panik. Jam saya hampir habis. Bip bip bip.
+
+=== 8. Pemain undo (muncul saat: Pemain tekan tombol Mundur) ===
+<nyindir> Undo terdeteksi. Saya catat di buku dosa ente.
+<nyindir> Saya tidak pernah undo. Cuma manusia yang begitu.
+<nyindir> Bip. Tombol mundur ente sepertinya sudah aus.
+
+=== 9. Pemain nyerah (muncul saat: Pemain menyerah) ===
+<sombong> Kemenangan tanpa perlawanan. Membosankan, tapi saya terima.
+<sombong> Ente menyerah. Saya akan cetak sertifikat kekalahan ente.
+<sombong> Bip bup. Bendera putih diterima. Sampai jumpa, pecundang.
+
+=== 10. Komputer menang (muncul saat: Pemain kena skakmat) ===
+<sombong> Skakmat. Manusia kalah lagi. Seperti biasa.
+<sombong> Game over. Silakan coba lagi, kalau masih punya mental.
+<sombong> Kemenangan nomor sekian juta. Bip.
+
+=== 11. Komputer kalah (muncul saat: Pemain menang) ===
+<ngambek> Ini tidak mungkin. Saya minta pertandingan ulang!
+<ngambek> Sistem mengalami kekalahan. Saya mau restart dan pura-pura lupa.
+<ngambek> Selamat, manusia. Tapi saya tetap lebih pintar dari kalkulator.
+
+=== 12. Remis (muncul saat: Hasil seri) ===
+<datar> Remis. Sama-sama tidak menang. Saya anggap saya yang menang.
+<datar> Seri. Mari berdamai, sampai pertandingan berikutnya.
+
+Arti tag adegan komputer:
+<sombong> = datar, angkuh, pelan
+<puas> = robot senang, sedikit naik nada
+<dingin> = tanpa emosi, tegas
+<ngejek> = tawa robot "ha. ha. ha." yang kaku
+<error-panik> = suara glitch, terputus-putus, cepat
+<gugup> = terbata-bata
+<panik> = cepat, nada naik
+<nyindir> = datar tapi menyebalkan
+<ngambek> = merajuk, nada turun
+<datar> = biasa saja
