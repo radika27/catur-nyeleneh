@@ -326,6 +326,7 @@ body.shakeall{animation:shake2 .6s}
 .j-btns{display:flex;gap:8px;margin-bottom:8px}.j-btns .btn{flex:1}
 .j-btns .btn:disabled{opacity:.4;cursor:not-allowed}
 .j-warn{color:#ff8f8f;font-weight:800;margin:0 0 8px}
+.j-npcbox{margin-top:10px}.j-npcbox .j-sec{margin:0}
 .j-npc{max-height:150px;overflow:auto;display:flex;flex-direction:column;gap:3px}
 .j-npc div{display:grid;grid-template-columns:1fr 64px 150px;gap:6px;background:var(--panel2);border-radius:8px;padding:4px 8px}
 .j-npc .s{font-weight:800;font-size:11px;text-align:center;border-radius:10px}
@@ -680,6 +681,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
         <button class="btn" id="jNext">⏭ Langkah Berikut</button>
         <div class="seg" id="jSpeed"><button data-v="4000">🐢 Pelan</button><button data-v="2000" class="on">🚶 Sedang</button><button data-v="600">🏎️ Ngebut</button></div>
       </div>
+      <div class="j-npcbox" id="jNpcBox"></div>
     </div>
     <div class="judi-right">
       <div class="j-betinfo" id="jBetInfo" hidden></div>
@@ -2757,7 +2759,8 @@ function jRenderSetup(){
     <div class="j-btns"><button class="btn" id="jLoan">💸 Pinjol Pak RT ${rp(50000)}</button><button class="btn" id="jLoanBig">🏦 Kredit Bank Keliling ${rp(50000000)}</button></div>
     <div class="j-btns"><button class="btn" id="jPay" ${!JW.utang||!JW.uang?'disabled':''}>🧾 Bayar Utang</button></div>
     <small class="muted" style="display:block;margin:-4px 0 8px">Bunga pinjaman 20%. Pinjem ${rp(50000)} balikin ${rp(60000)}; pinjem ${rp(50000000)} balikin ${rp(60000000)}.</small>
-    ${JW.uang<5000?'<p class="j-warn">Duit lu abis, bang! Gorengan aje kagak kebeli. Pinjem dulu noh 👆</p>':''}
+    ${JW.uang<5000?'<p class="j-warn">Duit lu abis, bang! Gorengan aje kagak kebeli. Pinjem dulu noh 👆</p>':''}`;
+  $('#jNpcBox').innerHTML=`
     <div class="j-sec"><b>🎰 Penjudi laen di pos ronda (${J.npc.length} orang)</b><div class="j-npc">${J.npc.map(x=>`<div><span>${x.name}</span><span class="s ${x.side}">${SIDE_TXT[x.side]}</span><span>${x.label} <small class="muted">${rp(x.amt)}</small></span></div>`).join('')}</div>
       <small class="muted">Total taruhan: ${rp(Object.values(jPools()).reduce((a,b)=>a+b,0))} • Bandar RT motong 10%. Ini UANG MAINAN, bukan duit beneran. Judi beneran mah bikin miskin, tong!</small></div>`;
   $('#jSetup').querySelectorAll('.j-lv button').forEach(b=>b.onclick=()=>{J.level=+b.dataset.l;jRenderSetup();});
