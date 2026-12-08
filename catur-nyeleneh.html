@@ -1257,7 +1257,7 @@ function cleanForSpeech(t){
     .replace(/\s+/g,' ').trim();
 }
 // Rekaman suara asli Bang Mamat (dipotong per kalimat). Kunci = teks kalimat yang dinormalisasi.
-const VOICE_CLIPS={"dasarbegokayakprabowolu":"audio/komentator/blunder_01.mp3","barusanlusedekahpoinkekomputerdermawanbenerdah":"audio/komentator/blunder_02.mp3","rajelusekaranglaginyarikontrakanbaru":"audio/komentator/blunder_03.mp3","mendinglumaencongklakajedahlebihaman":"audio/komentator/blunder_04.mp3","langkahbeginibakaljadibahanghibahemakemaksaturt":"audio/komentator/blunder_05.mp3","blunderkelasberatayamjagotetanggeajemaennyelebihbagus":"audio/komentator/blunder_06.mp3","iniblunderapesumbangansukarelabang":"audio/komentator/blunder_07.mp3","bidaklubarusanbikinpetisionlinemintagantipemaen":"audio/komentator/blunder_08.mp3","komputernyeketawaampekipasnyebunyingikngikngik":"audio/komentator/blunder_09.mp3","waduhwaduhlubangkitlagikayakhargacabepaslebaran":"audio/komentator/comeback_01.mp3","comebackbangtadiudehmautenggelemsekarangmalahngebalik":"audio/komentator/comeback_02.mp3","gilekeadaanberbalikkomputermulaikeringetandingin":"audio/komentator/comeback_03.mp3","nihcontekanjanganbilangbilangpengawasye":"audio/komentator/contek_01.mp3","bisikangaibikutinpanahijotong":"audio/komentator/contek_02.mp3","contekandikirimjanganbilangdariaye":"audio/komentator/contek_03.mp3","bocoransoalujiannasionalcaturkhususbuatlu":"audio/komentator/contek_04.mp3","inicontekankayakliriklagudikaraoke":"audio/komentator/contek_05.mp3","mikirnyelamaamatlaginungguinwangsit":"audio/komentator/lama_01.mp3","halomasihiduplubidakluudehpadengantuk":"audio/komentator/lama_02.mp3","lamabenerkayaknungguinbaleschatdaridoi":"audio/komentator/lama_03.mp3","jangankebanyakanmikirntarbotakkayakbidak":"audio/komentator/lama_04.mp3","babertudehketidurannungguinlangkahlu":"audio/komentator/lama_05.mp3","laginyarilangkahapenyarijodohlamabenerdah":"audio/komentator/lama_06.mp3","kudeajegelenggelengngeliatlangkahlu":"audio/komentator/salah_01.mp3","inicaturbangbukanulartangge":"audio/komentator/salah_02.mp3","bidakbidaklumulaibikingrupwakagakngajaklu":"audio/komentator/salah_03.mp3","langkahlukayakjanjimaniskedengerannyeokeujungnyezonk":"audio/komentator/salah_04.mp3","bentenglubarusanngajuinsuratresigntong":"audio/komentator/salah_05.mp3","salahdahkayaktransferkerekeningoranglaen":"audio/komentator/salah_06.mp3","nyambidakludimakankomputerlumayanbuatlauk":"audio/komentator/dimakan_01.mp3","komputernyomotbidaklukayakgorengandikondangan":"audio/komentator/dimakan_02.mp3","atupasukanlugugurmohondoanyeye":"audio/komentator/dimakan_03.mp3","bidakludiangkutkayakmotorkenaderek":"audio/komentator/dimakan_04.mp3","komputermakasihtraktirannyebang":"audio/komentator/dimakan_05.mp3","bidakludicaplokkayaktanahwarisanamesodara":"audio/komentator/dimakan_06.mp3","pinterbenerluseringmakanmbgye":"audio/komentator/brilian_01.mp3","busyetdahinilangkahapeilmupeletmagnuscarlsenampefollowiglu":"audio/komentator/brilian_02.mp3","gilelundrootaklukayaknyeabisdiupgradepakesemurjengkolporsidobel":"audio/komentator/brilian_03.mp3","komputernyeamperestartsendirikagetdiengeliatlu":"audio/komentator/brilian_04.mp3","pengorbanansaktibidaklurelajaditumbalmantepbenerdah":"audio/komentator/brilian_05.mp3","briliandukunsebelahlangsungtutuppraktekkalahsaingamelu":"audio/komentator/brilian_06.mp3","langkahbeginimahkududipajangdibalihoperempatantong":"audio/komentator/brilian_07.mp3","enginenyeampenanyainimanusiabeneranapejin":"audio/komentator/brilian_08.mp3","lumaincaturpakecheatcodeyeiqluduaratuskali":"audio/komentator/brilian_09.mp3","babertampenangisbahagialangsungbikinsyukurannasiuduk":"audio/komentator/brilian_10.mp3","cumanatujalanselametehlunemukayaknemuparkirankosongpaslebaran":"audio/komentator/hebat_01.mp3","matelumateelangyeapematenyaridiskonan":"audio/komentator/hebat_02.mp3","langkahkuncibanglukayaksatpamyangnemukuncimotorilang":"audio/komentator/hebat_03.mp3","hebatlukayaknemuduitgocapdikantongcelanalama":"audio/komentator/hebat_04.mp3","pahlawanlutongpahlawantanpatandajase":"audio/komentator/hebat_05.mp3","tajembenerdahkayakomonganmpoklehadiwarung":"audio/komentator/hebat_06.mp3","skakrajelukepanasankayakantrisembakosiangbolong":"audio/komentator/skakbeta_01.mp3","skaklindunginrajelujangandiliatindoang":"audio/komentator/skakbeta_02.mp3","skakrajelulagididatengindebtcollector":"audio/komentator/skakbeta_03.mp3","skakrajelupanikkayakliatnotifsaldotidakmencukupi":"audio/komentator/skakbeta_04.mp3","skakrajeludikepungkayakartisdibandara":"audio/komentator/skakbeta_05.mp3","nyamrasanyekayakayamgepreklevelsepuluh":"audio/komentator/makan_01.mp3","makanteruskayakdiprasmanankondangan":"audio/komentator/makan_02.mp3","atubidaklawanmasukperutkenyanglu":"audio/komentator/makan_03.mp3","hapditangkepkayakmalingjemuran":"audio/komentator/makan_04.mp3","lahapbenerkayakanakkosditanggalmude":"audio/komentator/makan_05.mp3","dimakankomputerlangsunglaporkebabert":"audio/komentator/makan_06.mp3","skakrajelawanpanikkayaklupamatiinkompor":"audio/komentator/skaklawan_01.mp3","skakrajekomputerkeringetdingintong":"audio/komentator/skaklawan_02.mp3","skakkejarteruskayakngejardiskonduabelasduabelas":"audio/komentator/skaklawan_03.mp3","skakrajelawankaburkayakdikejaranjingkomplek":"audio/komentator/skaklawan_04.mp3","skakkomputerlangsungnelponcustomerservice":"audio/komentator/skaklawan_05.mp3","selametdatengdiligacaturantarrtayopilihlawanlutong":"audio/komentator/buka_01.mp3","selametdatengdiligacaturantarrtjanganmalumaluinwargetong":"audio/komentator/buka_02.mp3","pertandingandimulaisiapinkopiamementalbaje":"audio/komentator/buka_03.mp3","bismillahdulubiarbidaknyekagakkesurupan":"audio/komentator/buka_04.mp3","pertandingandimulaiyangkalahtraktirestehsertye":"audio/komentator/buka_05.mp3","pertandinganmakinpanasnihkayaksambelulekmpokleha":"audio/komentator/tegang_01.mp3","tegangbenerdahkagakadeyangmaungalah":"audio/komentator/tegang_02.mp3","sengitbangpenontondiposrondaampeberdirisemua":"audio/komentator/tegang_03.mp3","seimbangbangetkayaktimbangandipasarsiapeyangbakalkeplesetduluan":"audio/komentator/tegang_04.mp3","ratukomputerlagikejepitsikatsebelomkabur":"audio/komentator/raturawan_01.mp3","ratulawanterancemkesempetanemaskayakpromotanggalkembar":"audio/komentator/raturawan_02.mp3","ratukomputergemeterangasbang":"audio/komentator/raturawan_03.mp3","awasratuludiincerkayakgorenganterakhirdimejarapat":"audio/komentator/ratu_01.mp3","ratuludalembahayeselametinsebelomjadimeme":"audio/komentator/ratu_02.mp3","psstratululagidikuntitatiatibang":"audio/komentator/ratu_03.mp3","ratuludiintipmusuhkayakjemurandiintipmaling":"audio/komentator/ratu_04.mp3","ratulumaudiculikburuansebelomviraldigrupwa":"audio/komentator/ratu_05.mp3","skaksterrajekagakbisageraktapikagakdiskakremissemuepulangbawanasikotak":"audio/komentator/pat_01.mp3","patkayakdebatkusirkagakadeyangmenang":"audio/komentator/pat_02.mp3","skaksterrajekejebakkayakdiliftmatilampu":"audio/komentator/pat_03.mp3","jamkomputermulaiabistekanterusbang":"audio/komentator/waktukomp_01.mp3","komputerkehabisanwaktubikindiepaniktong":"audio/komentator/waktukomp_02.mp3","waktulukritisburuanjalanburuan":"audio/komentator/waktu2_01.mp3","detikdetikterakhirbangjantungayeampedegdegan":"audio/komentator/waktu2_02.mp3","gerakgerakgerakjanganampebenderajatoh":"audio/komentator/waktu2_03.mp3","jamlutinggalsemenitbangjangankebanyakanbengong":"audio/komentator/waktu1_01.mp3","waktumulaimepetnihjangansantaikayakdipantai":"audio/komentator/waktu1_02.mp3","semenitlagigerakcepettongkayakngejarangkot":"audio/komentator/waktu1_03.mp3","aduhbiyungposisiluancurkayakjalankampungabisujan":"audio/komentator/ambruk_01.mp3","waduhkeadaanlumakinparahtariknapasdulutong":"audio/komentator/ambruk_02.mp3","posisiluambrukbangkayaktendakondanganketiupangin":"audio/komentator/ambruk_03.mp3","remisdamaiituindahkayaktanggalgajian":"audio/komentator/remis_01.mp3","seribagiduekayakmartabak":"audio/komentator/remis_02.mp3","remiskayakkoalisiujungnyebagibagi":"audio/komentator/remis_03.mp3","sabarnapabelomgiliranluorangsabardisayangkomputer":"audio/komentator/sistem_01.mp3","sabarkomputerlagimikirjangandigangguntarngambekdie":"audio/komentator/sistem_02.mp3","maumundurkemanejalanajebelombang":"audio/komentator/sistem_03.mp3","gamenyeudehkelarmaunyerahkesiapelagikekeadaan":"audio/komentator/sistem_04.mp3","testesatuduetigebangmamatsiapngomentarintong":"audio/komentator/sistem_05.mp3","skakmatkomputerresmimintamaapamekeluarganye":"audio/komentator/menang_01.mp3","skakmatlupantesdapettumpengamepiagemkelurahan":"audio/komentator/menang_02.mp3","skakmatkomputerlangsunguninstalldirinyesendiri":"audio/komentator/menang_03.mp3","skakmatnamalubakaldiumuminditoamasjid":"audio/komentator/menang_04.mp3","yehhcupubangetdahlu":"audio/komentator/undo_01.mp3","munduridupajekagakbisadiundotapicaturmahbolehdah":"audio/komentator/undo_02.mp3","okekitepurapuratadikagakkejadianapeape":"audio/komentator/undo_03.mp3","mesinwaktudiaktifinjanganbilangdoraemonye":"audio/komentator/undo_04.mp3","undomulukayakngetikchatkegebetan":"audio/komentator/undo_05.mp3","mundurlagikayakmotormogokditanjakan":"audio/komentator/undo_06.mp3","langkahluditarikkayakkebijakanyangdiprotesnetizen":"audio/komentator/undo_07.mp3","mundurkekwapresituye":"audio/komentator/nyerahtanya_01.mp3","nahgitudongjagoanbetawikagakkaburkayakditagihutang":"audio/komentator/batalnyerah_01.mp3","dasarfufufafa":"audio/komentator/nyerah_01.mp3","benderaputihberkibarhargediriikutterbang":"audio/komentator/nyerah_02.mp3","kaburdarimedanperangkayakditagihiurankas":"audio/komentator/nyerah_03.mp3","lunyerahkomputerlangsungbikinpengumumandigrupwart":"audio/komentator/nyerah_04.mp3","nyerahtanpasyaratbidakbidaklukecewaberatbang":"audio/komentator/nyerah_05.mp3","skakmatrajeluwafatdengankagakterhormatcobalagijagoan":"audio/komentator/kalah_01.mp3","skakmatkomputerjogettiktokdiataspapan":"audio/komentator/kalah_02.mp3","skakmatrajelutumbangkayaktianglistrikkenalayangan":"audio/komentator/kalah_03.mp3","skakmatsabarkalahitumenangyangketundelamabener":"audio/komentator/kalah_04.mp3","waktuabiskomputerkelamaanmikirkayaknungguinojolpasujanlumenangbang":"audio/komentator/waktuhabis_01.mp3","waktuabislukelamaanmikirkayakmilihmenudiwartegkalahdahlu":"audio/komentator/waktuhabis_02.mp3"};
+const VOICE_CLIPS={"dasarbegokayakprabowolu":"audio/komentator/blunder_01.mp3","barusanlusedekahpoinkekomputerdermawanbenerdah":"audio/komentator/blunder_02.mp3","rajelusekaranglaginyarikontrakanbaru":"audio/komentator/blunder_03.mp3","mendinglumaencongklakajedahlebihaman":"audio/komentator/blunder_04.mp3","langkahbeginibakaljadibahanghibahemakemaksaturt":"audio/komentator/blunder_05.mp3","blunderkelasberatayamjagotetanggeajemaennyelebihbagus":"audio/komentator/blunder_06.mp3","iniblunderapesumbangansukarelabang":"audio/komentator/blunder_07.mp3","bidaklubarusanbikinpetisionlinemintagantipemaen":"audio/komentator/blunder_08.mp3","komputernyeketawaampekipasnyebunyingikngikngik":"audio/komentator/blunder_09.mp3","waduhwaduhlubangkitlagikayakhargacabepaslebaran":"audio/komentator/comeback_01.mp3","comebackbangtadiudehmautenggelemsekarangmalahngebalik":"audio/komentator/comeback_02.mp3","gilekeadaanberbalikkomputermulaikeringetandingin":"audio/komentator/comeback_03.mp3","nihcontekanjanganbilangbilangpengawasye":"audio/komentator/contek_01.mp3","bisikangaibikutinpanahijotong":"audio/komentator/contek_02.mp3","contekandikirimjanganbilangdariaye":"audio/komentator/contek_03.mp3","bocoransoalujiannasionalcaturkhususbuatlu":"audio/komentator/contek_04.mp3","inicontekankayakliriklagudikaraoke":"audio/komentator/contek_05.mp3","mikirnyelamaamatlaginungguinwangsit":"audio/komentator/lama_01.mp3","halomasihiduplubidakluudehpadengantuk":"audio/komentator/lama_02.mp3","lamabenerkayaknungguinbaleschatdaridoi":"audio/komentator/lama_03.mp3","jangankebanyakanmikirntarbotakkayakbidak":"audio/komentator/lama_04.mp3","babertudehketidurannungguinlangkahlu":"audio/komentator/lama_05.mp3","laginyarilangkahapenyarijodohlamabenerdah":"audio/komentator/lama_06.mp3","kudeajegelenggelengngeliatlangkahlu":"audio/komentator/salah_01.mp3","inicaturbangbukanulartangge":"audio/komentator/salah_02.mp3","bidakbidaklumulaibikingrupwakagakngajaklu":"audio/komentator/salah_03.mp3","langkahlukayakjanjimaniskedengerannyeokeujungnyezonk":"audio/komentator/salah_04.mp3","bentenglubarusanngajuinsuratresigntong":"audio/komentator/salah_05.mp3","salahdahkayaktransferkerekeningoranglaen":"audio/komentator/salah_06.mp3","nyambidakludimakankomputerlumayanbuatlauk":"audio/komentator/dimakan_01.mp3","komputernyomotbidaklukayakgorengandikondangan":"audio/komentator/dimakan_02.mp3","atupasukanlugugurmohondoanyeye":"audio/komentator/dimakan_03.mp3","bidakludiangkutkayakmotorkenaderek":"audio/komentator/dimakan_04.mp3","komputermakasihtraktirannyebang":"audio/komentator/dimakan_05.mp3","bidakludicaplokkayaktanahwarisanamesodara":"audio/komentator/dimakan_06.mp3","pinterbenerluseringmakanmbgye":"audio/komentator/brilian_01.mp3","busyetdahinilangkahapeilmupeletmagnuscarlsenampefollowiglu":"audio/komentator/brilian_02.mp3","gilelundrootaklukayaknyeabisdiupgradepakesemurjengkolporsidobel":"audio/komentator/brilian_03.mp3","komputernyeamperestartsendirikagetdiengeliatlu":"audio/komentator/brilian_04.mp3","pengorbanansaktibidaklurelajaditumbalmantepbenerdah":"audio/komentator/brilian_05.mp3","briliandukunsebelahlangsungtutuppraktekkalahsaingamelu":"audio/komentator/brilian_06.mp3","langkahbeginimahkududipajangdibalihoperempatantong":"audio/komentator/brilian_07.mp3","enginenyeampenanyainimanusiabeneranapejin":"audio/komentator/brilian_08.mp3","lumaincaturpakecheatcodeyeiqluduaratuskali":"audio/komentator/brilian_09.mp3","babertampenangisbahagialangsungbikinsyukurannasiuduk":"audio/komentator/brilian_10.mp3","cumanatujalanselametehlunemukayaknemuparkirankosongpaslebaran":"audio/komentator/hebat_01.mp3","matelumateelangyeapematenyaridiskonan":"audio/komentator/hebat_02.mp3","langkahkuncibanglukayaksatpamyangnemukuncimotorilang":"audio/komentator/hebat_03.mp3","hebatlukayaknemuduitgocapdikantongcelanalama":"audio/komentator/hebat_04.mp3","pahlawanlutongpahlawantanpatandajase":"audio/komentator/hebat_05.mp3","tajembenerdahkayakomonganmpoklehadiwarung":"audio/komentator/hebat_06.mp3","skakrajelukepanasankayakantrisembakosiangbolong":"audio/komentator/skakbeta_01.mp3","skaklindunginrajelujangandiliatindoang":"audio/komentator/skakbeta_02.mp3","skakrajelulagididatengindebtcollector":"audio/komentator/skakbeta_03.mp3","skakrajelupanikkayakliatnotifsaldotidakmencukupi":"audio/komentator/skakbeta_04.mp3","skakrajeludikepungkayakartisdibandara":"audio/komentator/skakbeta_05.mp3","nyamrasanyekayakayamgepreklevelsepuluh":"audio/komentator/makan_01.mp3","makanteruskayakdiprasmanankondangan":"audio/komentator/makan_02.mp3","atubidaklawanmasukperutkenyanglu":"audio/komentator/makan_03.mp3","hapditangkepkayakmalingjemuran":"audio/komentator/makan_04.mp3","lahapbenerkayakanakkosditanggalmude":"audio/komentator/makan_05.mp3","dimakankomputerlangsunglaporkebabert":"audio/komentator/makan_06.mp3","skakrajelawanpanikkayaklupamatiinkompor":"audio/komentator/skaklawan_01.mp3","skakrajekomputerkeringetdingintong":"audio/komentator/skaklawan_02.mp3","skakkejarteruskayakngejardiskonduabelasduabelas":"audio/komentator/skaklawan_03.mp3","skakrajelawankaburkayakdikejaranjingkomplek":"audio/komentator/skaklawan_04.mp3","skakkomputerlangsungnelponcustomerservice":"audio/komentator/skaklawan_05.mp3","selametdatengdiligacaturantarrtayopilihlawanlutong":"audio/komentator/buka_01.mp3","selametdatengdiligacaturantarrtjanganmalumaluinwargetong":"audio/komentator/buka_02.mp3","pertandingandimulaisiapinkopiamementalbaje":"audio/komentator/buka_03.mp3","bismillahdulubiarbidaknyekagakkesurupan":"audio/komentator/buka_04.mp3","pertandingandimulaiyangkalahtraktirestehsertye":"audio/komentator/buka_05.mp3","pertandinganmakinpanasnihkayaksambelulekmpokleha":"audio/komentator/tegang_01.mp3","tegangbenerdahkagakadeyangmaungalah":"audio/komentator/tegang_02.mp3","sengitbangpenontondiposrondaampeberdirisemua":"audio/komentator/tegang_03.mp3","seimbangbangetkayaktimbangandipasarsiapeyangbakalkeplesetduluan":"audio/komentator/tegang_04.mp3","ratukomputerlagikejepitsikatsebelomkabur":"audio/komentator/raturawan_01.mp3","ratulawanterancemkesempetanemaskayakpromotanggalkembar":"audio/komentator/raturawan_02.mp3","ratukomputergemeterangasbang":"audio/komentator/raturawan_03.mp3","awasratuludiincerkayakgorenganterakhirdimejarapat":"audio/komentator/ratu_01.mp3","ratuludalembahayeselametinsebelomjadimeme":"audio/komentator/ratu_02.mp3","psstratululagidikuntitatiatibang":"audio/komentator/ratu_03.mp3","ratuludiintipmusuhkayakjemurandiintipmaling":"audio/komentator/ratu_04.mp3","ratulumaudiculikburuansebelomviraldigrupwa":"audio/komentator/ratu_05.mp3","skaksterrajekagakbisageraktapikagakdiskakremissemuepulangbawanasikotak":"audio/komentator/pat_01.mp3","patkayakdebatkusirkagakadeyangmenang":"audio/komentator/pat_02.mp3","skaksterrajekejebakkayakdiliftmatilampu":"audio/komentator/pat_03.mp3","jamkomputermulaiabistekanterusbang":"audio/komentator/waktukomp_01.mp3","komputerkehabisanwaktubikindiepaniktong":"audio/komentator/waktukomp_02.mp3","waktulukritisburuanjalanburuan":"audio/komentator/waktu2_01.mp3","detikdetikterakhirbangjantungayeampedegdegan":"audio/komentator/waktu2_02.mp3","gerakgerakgerakjanganampebenderajatoh":"audio/komentator/waktu2_03.mp3","jamlutinggalsemenitbangjangankebanyakanbengong":"audio/komentator/waktu1_01.mp3","waktumulaimepetnihjangansantaikayakdipantai":"audio/komentator/waktu1_02.mp3","semenitlagigerakcepettongkayakngejarangkot":"audio/komentator/waktu1_03.mp3","aduhbiyungposisiluancurkayakjalankampungabisujan":"audio/komentator/ambruk_01.mp3","waduhkeadaanlumakinparahtariknapasdulutong":"audio/komentator/ambruk_02.mp3","posisiluambrukbangkayaktendakondanganketiupangin":"audio/komentator/ambruk_03.mp3","remisdamaiituindahkayaktanggalgajian":"audio/komentator/remis_01.mp3","seribagiduekayakmartabak":"audio/komentator/remis_02.mp3","remiskayakkoalisiujungnyebagibagi":"audio/komentator/remis_03.mp3","sabarnapabelomgiliranluorangsabardisayangkomputer":"audio/komentator/sistem_01.mp3","sabarkomputerlagimikirjangandigangguntarngambekdie":"audio/komentator/sistem_02.mp3","maumundurkemanejalanajebelombang":"audio/komentator/sistem_03.mp3","gamenyeudehkelarmaunyerahkesiapelagikekeadaan":"audio/komentator/sistem_04.mp3","testesatuduetigebangmamatsiapngomentarintong":"audio/komentator/sistem_05.mp3","skakmatkomputerresmimintamaapamekeluarganye":"audio/komentator/menang_01.mp3","skakmatlupantesdapettumpengamepiagemkelurahan":"audio/komentator/menang_02.mp3","skakmatkomputerlangsunguninstalldirinyesendiri":"audio/komentator/menang_03.mp3","skakmatnamalubakaldiumuminditoamasjid":"audio/komentator/menang_04.mp3","yehhcupubangetdahlu":"audio/komentator/undo_01.mp3","munduridupajekagakbisadiundotapicaturmahbolehdah":"audio/komentator/undo_02.mp3","okekitepurapuratadikagakkejadianapeape":"audio/komentator/undo_03.mp3","mesinwaktudiaktifinjanganbilangdoraemonye":"audio/komentator/undo_04.mp3","undomulukayakngetikchatkegebetan":"audio/komentator/undo_05.mp3","mundurlagikayakmotormogokditanjakan":"audio/komentator/undo_06.mp3","langkahluditarikkayakkebijakanyangdiprotesnetizen":"audio/komentator/undo_07.mp3","mundurkekwapresituye":"audio/komentator/nyerahtanya_01.mp3","nahgitudongjagoanbetawikagakkaburkayakditagihutang":"audio/komentator/batalnyerah_01.mp3","dasarfufufafa":"audio/komentator/nyerah_01.mp3","benderaputihberkibarhargediriikutterbang":"audio/komentator/nyerah_02.mp3","kaburdarimedanperangkayakditagihiurankas":"audio/komentator/nyerah_03.mp3","lunyerahkomputerlangsungbikinpengumumandigrupwart":"audio/komentator/nyerah_04.mp3","nyerahtanpasyaratbidakbidaklukecewaberatbang":"audio/komentator/nyerah_05.mp3","skakmatrajeluwafatdengankagakterhormatcobalagijagoan":"audio/komentator/kalah_01.mp3","skakmatkomputerjogettiktokdiataspapan":"audio/komentator/kalah_02.mp3","skakmatrajelutumbangkayaktianglistrikkenalayangan":"audio/komentator/kalah_03.mp3","skakmatsabarkalahitumenangyangketundelamabener":"audio/komentator/kalah_04.mp3","waktuabiskomputerkelamaanmikirkayaknungguinojolpasujanlumenangbang":"audio/komentator/waktuhabis_01.mp3","waktuabislukelamaanmikirkayakmilihmenudiwartegkalahdahlu":"audio/komentator/waktuhabis_02.mp3","duelantarwargedimulaiyangkalahkagakbisanyalahinmesintong":"audio/komentator/duo_mulai_01.mp3","satuhpberduakayaksepiringnasiudukdibagiduegas":"audio/komentator/duo_mulai_02.mp3","wargelawanwargepenontondiposrondaudehsiaptaruhankacang":"audio/komentator/duo_mulai_03.mp3","dueldimulaijanganberantembeneranyeinicumacatur":"audio/komentator/duo_mulai_04.mp3","operhpnyegiliranlawan":"audio/komentator/duo_oper_01.mp3","gantiantongjanganngintipmulu":"audio/komentator/duo_oper_02.mp3","sekaranggiliransebelahkasihhpnyejangandipeganginterus":"audio/komentator/duo_oper_03.mp3","ayooperkayakoperboladilapanganrt":"audio/komentator/duo_oper_04.mp3","skakmatyangmenangbolehbelaguyangkalahtraktirgorengan":"audio/komentator/duo_skakmat_01.mp3","skakmatrajelawantumbangkayaktendakondanganketiupangin":"audio/komentator/duo_skakmat_02.mp3","skakmatduelwargekelarjuaranyeudehketauan":"audio/komentator/duo_skakmat_03.mp3","skakmatyangkalahjanganngambekbesoktandinglagidiposronda":"audio/komentator/duo_skakmat_04.mp3","waktuabiskelamaanmikirbenderajatohduluan":"audio/komentator/duo_waktuhabis_01.mp3","waktuabisbengongkelamaanlawannyemenanggratis":"audio/komentator/duo_waktuhabis_02.mp3","benderaputihberkibarduelwargekelarsebelomwaktunye":"audio/komentator/duo_nyerah_01.mp3","nyerahametetanggesendirimalubenerdahamesaturt":"audio/komentator/duo_nyerah_02.mp3","kaburdariduelkayakditagihutangametetangge":"audio/komentator/duo_nyerah_03.mp3","maumundurkemanebelomadeyangjalanbang":"audio/komentator/duo_sistem_01.mp3","assalamualaikumwargepilihlevellawanduluabisentugasmaen":"audio/komentator/buka_06.mp3"};
 const normKey=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 const CLIP_KEYS=Object.keys(VOICE_CLIPS).sort((a,b)=>b.length-a.length);
 // pecah teks komentar jadi urutan rekaman (mis. kalimat kunci + kalimat sambungan)
@@ -1872,13 +1872,13 @@ function evalGraph(){
 }
 function wireSummary(){
   $('#sumModal').classList.add('open');
-  const closeSum=()=>{replayStop();$('#sumModal').classList.remove('open');};
+  const closeSum=()=>{replayStop();profStop();$('#sumModal').classList.remove('open');};
   $('#sumClose').onclick=closeSum;
   $('#sumNew').onclick=()=>{closeSum();openStart();};
   $('#sumBox').querySelectorAll('.sum-tabs button').forEach(b=>b.onclick=()=>{
     $('#sumBox').querySelectorAll('.sum-tabs button').forEach(x=>x.classList.toggle('on',x===b));
     const rp=b.dataset.t==='replay';$('#tabStat').hidden=rp;$('#tabReplay').hidden=!rp;
-    if(rp)openReplay();else replayStop();
+    if(rp)openReplay();else{replayStop();profStop();}
   });
 }
 /* rapor duel 2 pemain: siape yang lebih jago */
@@ -1981,22 +1981,51 @@ const PROF={
     bad:'Kesimpulan gue: lu kudu banyak belajar. Mulai dari bedain kude ame gajah dulu.'
   }
 };
-const R={boards:[],i:0,timer:null};
+const R={boards:[],i:0,timer:null,clips:[]};
 const pickDet=(arr,i)=>arr[(i*7+3)%arr.length];
+const detIdx=(arr,i)=>(i*7+3)%arr.length;
+
+/* ---------- SUARA PROF. BEJO ----------
+   Rekaman ada di audio/profesor/<nama>.mp3. Nama file = nama di naskah-profesor.txt.
+   PROF_HAVE = rekaman yang sudah ada; yang belum direkam cukup tampil sebagai teks.
+   Aturan: suara kagak pernah numpuk (satu jalan, sisanye nunggu/dilewati). */
+const PROF_HAVE=new Set(['judi_barang_agya','judi_barang_gorengan','judi_barang_rokok','judi_bayar_nyicil','judi_omel_ilang','judi_omel_kalah','judi_omel_menang','judi_pinjem_bank','judi_pinjem_rt','judi_rekap_cakep_01','judi_rekap_cakep_02','judi_rekap_cakep_03','judi_rekap_cakep_04','judi_rekap_gakbrilian','judi_sambutan_01','judi_tolak_agya_1','judi_tolak_agya_2','judi_tolak_agya_3','judi_utang_01','judi_utang_02','judi_utang_03','judi_utang_04','prof_blunder_01','prof_blunder_02','prof_blunder_03','prof_brilian_01','prof_brilian_02','prof_brilian_03','prof_kesimpulan_bagus','prof_kesimpulan_jelek','prof_kesimpulan_lumayan']);
+let profAudio=null,profEndPly=-99;
+const profClip=n=>PROF_HAVE.has(n)?`audio/profesor/${n}.mp3`:null;
+function profStop(){if(profAudio){profAudio.onended=null;profAudio.onerror=null;profAudio.pause();profAudio=null;}}
+function profBusy(){return !!profAudio;}
+// force: motong suara yang lagi jalan (dipake kalau user sendiri yang mencet sesuatu)
+function profPlay(names,force,plyFn){
+  if(!G.voice)return false;
+  const list=names.map(profClip).filter(Boolean);if(!list.length)return false;
+  if(profAudio&&!force)return false;
+  profStop();stopVoice();
+  const step=()=>{const src=list.shift();
+    if(!src){profAudio=null;profEndPly=plyFn?plyFn():0;return;}
+    const a=new Audio(src);profAudio=a;a.onended=step;a.onerror=step;a.play().catch(()=>{if(profAudio===a)profAudio=null;});};
+  step();return true;
+}
+const PROF_FILE={intro:'prof_buka',brilliant:'prof_brilian',great:'prof_hebat',best:'prof_terbaik',excellent:'prof_bagussekali',good:'prof_bagus',
+  book:'prof_teori',forced:'prof_kepaksa',inaccuracy:'prof_kurangtepat',mistake:'prof_salah',blunder:'prof_blunder',
+  aiMove:'prof_komp',aiCapture:'prof_kompmakan',aiCheck:'prof_kompskak'};
 const fillT=(t,e)=>t.replace(/\{san\}/g,`<b>${e.san}</b>`).replace(/\{best\}/g,`<b class="best">${e.bestSan||'?'}</b>`);
 function profSays(i){
+  // R.clips = rekaman yang cocok sama kalimat yang tampil
+  const pk=(cat,n)=>{const arr=PROF[cat],k=detIdx(arr,n);R.clips=[`${PROF_FILE[cat]}_0${k+1}`];return arr[k];};
   if(i===0){
     const acc=G.accs.length?G.accs.reduce((a,b)=>a+b,0)/G.accs.length:0;
-    const v=!G.accs.length?'':acc>=78?PROF.end.great:acc>=55?PROF.end.ok:PROF.end.bad;
-    return pickDet(PROF.intro,G.hist.length)+(v?' '+v:'')+' Pencet ▶ buat mulai.';
+    const vk=!G.accs.length?null:acc>=78?'great':acc>=55?'ok':'bad';
+    const t=pk('intro',G.hist.length);
+    if(vk)R.clips.push({great:'prof_kesimpulan_bagus',ok:'prof_kesimpulan_lumayan',bad:'prof_kesimpulan_jelek'}[vk]);
+    return t+(vk?' '+PROF.end[vk]:'')+' Pencet ▶ buat mulai.';
   }
   const e=G.hist[i-1];
   if(!G.duo&&e.color!==G.player){
-    if(e.gaveCheck)return fillT(pickDet(PROF.aiCheck,i),e);
-    if(e.m.captured)return fillT(pickDet(PROF.aiCapture,i),e);
-    return fillT(pickDet(PROF.aiMove,i),e);
+    if(e.gaveCheck)return fillT(pk('aiCheck',i),e);
+    if(e.m.captured)return fillT(pk('aiCapture',i),e);
+    return fillT(pk('aiMove',i),e);
   }
-  const arr=PROF[e.cls]||PROF.good;let t=fillT(pickDet(arr,i),e);
+  const cat=PROF[e.cls]?e.cls:'good';let t=fillT(pk(cat,i),e);
   if(!e.bestSan)t=t.replace(/Harusnya gini lo: <b class="best">\?<\/b>\.?/,'');
   return t;
 }
@@ -2062,6 +2091,8 @@ function replayGo(i){
   else v.innerHTML='📋 Posisi awal';
   if(e&&e.opening)v.innerHTML+=`<div style="width:100%;font-size:12px;color:${e.opening.funny?'#ff8fb3':'#9cc4ff'}">📖 ${e.opening.eco} — ${e.opening.name}</div>`;
   $('#rpText').innerHTML=profSays(R.i);
+  // diputer otomatis: kalau Prof masih ngomong, langkah ini dilewati (kagak numpuk). Dipencet sendiri: langsung ganti.
+  profPlay(R.clips,!R.timer);
   $('#rpPos').textContent=`Langkah ${R.i} / ${R.boards.length-1}`;
   // daftar langkah
   let mh='';
@@ -2618,6 +2649,9 @@ const JPROF={
   mistake:['Salah, tong! Harusnya gini lo: {best}. Liat panah ijo.','Nah ini contoh yang jangan ditiru. Harusnye {best}.'],
   blunder:['BLUNDER! {side} nyumbang poin. Harusnya gini lo: {best}. Jangan ditiru ye!','Astaghfirullah, {side} blunder! Yang bener {best}. Penjudi yang pasang {side} mulai keringet dingin.']
 };
+const JFILE={brilliant:'brilian',great:'hebat',best:'terbaik',excellent:'bagussekali',good:'bagus',book:'teori',forced:'kepaksa',inaccuracy:'kurangtepat',mistake:'salah',blunder:'blunder'};
+// pick acak yang nyatet nama rekamannya (buat ringkasan akhir Prof)
+function pickJ(arr,prefix){const k=Math.floor(Math.random()*arr.length);if(J.endClips&&!J.endClips.some(x=>x.startsWith(prefix+'_')))J.endClips.push(`${prefix}_0${k+1}`);return arr[k];}
 function jSq(i){return'abcdefgh'[i&7]+(8-(i>>3));}
 function jEvalText(w){
   if(Math.abs(w)>=MATE-1000){const n=Math.ceil((MATE-Math.abs(w))/2);return`${w>0?'Putih':'Hitam'} bisa skakmat dalam ${n} langkah!`;}
@@ -2729,18 +2763,18 @@ function jRenderSetup(){
   $('#jSetup').querySelectorAll('.j-lv button').forEach(b=>b.onclick=()=>{J.level=+b.dataset.l;jRenderSetup();});
   $('#jSetup').querySelectorAll('.j-tc button').forEach(b=>b.onclick=()=>{J.tc=+b.dataset.t;J.clock={w:J.tc*60000,b:J.tc*60000};jClockRender();jRenderSetup();});
   $('#jSetup').querySelectorAll('.j-side button').forEach(b=>b.onclick=()=>{jPick.side=b.dataset.s;jRenderSetup();});
-  $('#jSetup').querySelectorAll('.j-item button').forEach(b=>b.onclick=()=>{jPick.item=b.dataset.k;jPick.qty=1;jRefuse=0;jRenderSetup();jProf(b.dataset.k==='agya'?'😱':'🧐',JITEM_TALK[b.dataset.k]);});
+  $('#jSetup').querySelectorAll('.j-item button').forEach(b=>b.onclick=()=>{jPick.item=b.dataset.k;jPick.qty=1;jRefuse=0;jRenderSetup();jProf(b.dataset.k==='agya'?'😱':'🧐',JITEM_TALK[b.dataset.k]);profPlay([`judi_barang_${b.dataset.k}`],true);});
   $('#jSetup').querySelectorAll('.j-qty button').forEach(b=>b.onclick=()=>{jPick.qty=+b.dataset.q;jRenderSetup();});
   $('#jGo').onclick=()=>{const amt=jPick.amt;if(amt<=0||amt>JW.uang)return;
-    if(jRefuse<3){const line=JREFUSE[jPick.item][jRefuse];jRefuse++;SFX.warn();
+    if(jRefuse<3){const line=JREFUSE[jPick.item][jRefuse];jRefuse++;SFX.warn();profPlay([`judi_tolak_${jPick.item}_${jRefuse}`],true);
       jProf(jRefuse===3?'😤':'🙅',`<b>DITOLAK (${jRefuse}/3)!</b> ${line}`);$('#jGo').textContent=jRefuse<3?'🎲 Tetep Pasang!':'🎲 Bodo Amat, Pasang!';return;}
     jRefuse=0;
     JW.uang-=amt;saveJW();
     const R=jRates({side:jPick.side,amt});J.bet={side:jPick.side,amt,rate:R[jPick.side],label:`${jPick.qty} ${jItem().e} ${jItem().n}`};jStart();};
   $('#jWatch').onclick=()=>{J.bet=null;jStart();};
-  $('#jLoan').onclick=()=>{JW.uang+=50000;JW.utang+=60000;saveJW();jProf('💸',`Pak RT minjemin ${rp(50000)}. Inget, balikinnye ${rp(60000)} ye. Kalo telat, debt collector-nye Bang Jampang langsung dateng bawa golok... golok-golokan.`);jRenderSetup();};
-  $('#jLoanBig').onclick=()=>{JW.uang+=50000000;JW.utang+=60000000;saveJW();jProf('🏦',`Bank keliling cair ${rp(50000000)}! Cukup buat DP... eh, buat taruhan satu mobil Agya. Balikinnye ${rp(60000000)}. Kalo kalah, siap-siap motor, kulkas, ame tipi diangkut.`);jRenderSetup();};
-  $('#jPay').onclick=()=>{const pay=Math.min(JW.uang,JW.utang);JW.uang-=pay;JW.utang-=pay;saveJW();jProf('🧾',JW.utang?`Bayar ${rp(pay)}. Utang masih ${rp(JW.utang)}. Nyicil terus kayak kredit motor.`:`Lunas! ${rp(pay)} udeh dibalikin. Pak RT seneng, lu boleh pinjem lagi kapan-kapan.`);jRenderSetup();};
+  $('#jLoan').onclick=()=>{JW.uang+=50000;JW.utang+=60000;saveJW();profPlay(['judi_pinjem_rt'],true);jProf('💸',`Pak RT minjemin ${rp(50000)}. Inget, balikinnye ${rp(60000)} ye. Kalo telat, debt collector-nye Bang Jampang langsung dateng bawa golok... golok-golokan.`);jRenderSetup();};
+  $('#jLoanBig').onclick=()=>{JW.uang+=50000000;JW.utang+=60000000;saveJW();profPlay(['judi_pinjem_bank'],true);jProf('🏦',`Bank keliling cair ${rp(50000000)}! Cukup buat DP... eh, buat taruhan satu mobil Agya. Balikinnye ${rp(60000000)}. Kalo kalah, siap-siap motor, kulkas, ame tipi diangkut.`);jRenderSetup();};
+  $('#jPay').onclick=()=>{const pay=Math.min(JW.uang,JW.utang);JW.uang-=pay;JW.utang-=pay;saveJW();jProf('🧾',JW.utang?`Bayar ${rp(pay)}. Utang masih ${rp(JW.utang)}. Nyicil terus kayak kredit motor.`:`Lunas! ${rp(pay)} udeh dibalikin. Pak RT seneng, lu boleh pinjem lagi kapan-kapan.`);if(JW.utang)profPlay(['judi_bayar_nyicil'],true);jRenderSetup();};
 }
 /* ---------- papan ---------- */
 function jArrow(f,t,col,dash){const p=sq=>[sq>>3,sq&7];const[r1,c1]=p(f),[r2,c2]=p(t);let x1=c1+.5,y1=r1+.5,x2=c2+.5,y2=r2+.5;const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy)||1;x2-=dx/L*.35;y2-=dy/L*.35;
@@ -2807,6 +2841,7 @@ function jNewGame(){
   $('#jSetup').hidden=false;$('#jBetInfo').hidden=true;$('#jCtrl').hidden=true;
   jRenderSetup();jRender();jClockRender();
   jProf('🧐','Selamet dateng di <b>Judi Catur</b> pos ronda! Dua komputer level sama bakal adu. Lu pasang taruhan pake uang mainan, terus belajar dari tiap langkahnye: gue jelasin kenapa bagus, kenapa jelek, dan <b>harusnya gini lo</b> (panah ijo).');
+  profPlay(['judi_sambutan_01'],true);
 }
 function jStart(){
   $('#jSetup').hidden=true;$('#jCtrl').hidden=false;
@@ -2815,6 +2850,7 @@ function jStart(){
   bi.innerHTML=J.bet?`🎲 Taruhan lu: <b>${J.bet.label}</b> (${rp(J.bet.amt)}) di <b>${SIDE_TXT[J.bet.side]}</b> • rate ${J.bet.rate.toFixed(2)}x → bisa dapet <b>${rp(J.bet.amt*J.bet.rate)}</b> (${setara(J.bet.amt*J.bet.rate)})`:'👀 Lu cuma nonton, kagak pasang taruhan.';
   J.running=true;J.paused=false;jSyncCtrl();clearInterval(J.ticker);J.ticker=setInterval(jClockRender,150);
   jProf(J.bet?'🤷':'🧐',`${J.bet?'<b>Ya udeh, terserah lu.</b> Gue udeh ngingetin 3 kali. Taruhan DITERIMA! Kalo bini lu marah, jangan bawa-bawa nama gue. ':''}Pertandingan dimulai! Level ${J.level} (${LEVEL_INFO[J.level].n}) lawan level ${J.level}, jam ${J.tc} menit per komputer. Perhatiin panah biru (putih) & oranye (hitam). Kalo ada panah ijo putus-putus, itu artinye <b>harusnya gini lo</b>.`);
+  profPlay(J.bet?['judi_terima_01','judi_mulai_01']:['judi_mulai_01'],true,()=>J.hist.length);
   J.timer=setTimeout(jStep,700);
 }
 function jSyncCtrl(){$('#jPlay').textContent=J.paused?'▶ Lanjut':'⏸ Jeda';$('#jPlay').disabled=J.over;$('#jNext').disabled=!J.paused||J.over;}
@@ -2846,7 +2882,7 @@ async function jStep(){
     const spent=Date.now()-J.thinking.start,need=Math.min(bengong?budget:minT,J.clock[side0]+50);
     if(spent<need)await new Promise(r2=>setTimeout(r2,need-spent));
     if(id!==J.gid)return;}
-  if(id!==J.gid)return;
+  if(id!==J.gid||!J.thinking)return;
   const thinkMs=Date.now()-J.thinking.start;
   J.clock[side0]-=Date.now()-J.thinking.start;J.thinking=null;jClockRender();
   if(J.clock[side0]<=0){J.clock[side0]=0;SFX.warn();return jEnd(opp(side0),`WAKTU ABIS! Jam ${side0==='w'?'Putih':'Hitam'} abis duluan — kelamaan bengong`);}
@@ -2868,6 +2904,11 @@ async function jStep(){
     text:`${bengong?`<div class="j-slow">🐌 ${side} kelamaan bengong ${(thinkMs/1000).toFixed(1)} detik! ${pick(['Kayak nunggu wangsit.','Prosesornye lagi mikirin mantan.','Kipasnye ampe bunyi ngik-ngik.','Jangan-jangan lagi update Windows.'])}</div>`:''}${J.clock[color]<15000?`<div class="j-slow">⏰ Jam ${side} tinggal ${jFmt(J.clock[color])}! ${pick(['Keringet dingin nih.','Buru-buru, tong!','Bisa-bisa kalah waktu!'])}</div>`:''}<div class="j-expl">📘 ${e.expl}</div><div>${quip}</div><div class="j-eval">📊 ${jEvalText(J.evalW)}${J.opening&&J.hist.length<=24?` • 📖 ${J.opening}`:''}</div>`,
     head:`${color==='w'?'⬜':'⬛'} ${side}: <b>${num} ${san}</b> <span class="vb" style="background:${c.color}">${c.sym}</span> <span style="color:${c.color}">${c.label}</span>`};
   if(J.view==null)jProf(e.snap.icon,e.snap.text,e.snap.head);   // kalo lagi liat langkah lama, komentar nggak ditimpa
+  // suara Prof: kagak numpuk, dan minimal VOICE_GAP langkah setelah suara terakhir kelar (kecuali BRILIAN/BLUNDER)
+  {const jcat=JPROF[e.cls]?e.cls:'good',jarr=JPROF[jcat],qk=detIdx(jarr,J.hist.length);
+   const clip=`judi_${JFILE[jcat]}_0${qk+1}`+(jarr[qk].includes('{side}')?'_'+side.toLowerCase():'');
+   const important=e.cls==='brilliant'||e.cls==='blunder';
+   if(J.view==null&&!profBusy()&&(important||J.hist.length-profEndPly>=VOICE_GAP))profPlay([clip],false,()=>J.hist.length);}
   if(m.captured)SFX.capture();else SFX.move();
   if(inCheck(pos,pos.turn))SFX.check();
   jRender();
@@ -2879,8 +2920,8 @@ function jRecap(res,why){
   const br=H.filter(e=>e.cls==='brilliant'||e.cls==='great').slice(0,3);
   if(br.length){
     out.push(`<b>✨ Langkah paling cakep:</b>`);
-    br.forEach(e=>out.push(`• <b>${e.num} ${e.san}</b> (${e.side}, ${CLS[e.cls].label}) — ${e.expl} ${pick(['Gue akuin bagus... tapi gue udeh liat dari 10 langkah sebelumnye, cuma males ngomong.','Langkah begini mah gue mainin sambil merem. Tapi buat komputer, lumayan lah.','Jangan kagum dulu, ini cuma kalkulator yang lagi beruntung.','Kalo lu yang maen, pasti lu kagak kepikiran. Ngaku aje.'])}`));
-  }else out.push(`<b>✨ Langkah brilian:</b> kagak ada sama sekali. Dua-duanye maen kayak pegawai kelurahan: aman, lempeng, ngebosenin.`);
+    br.forEach(e=>out.push(`• <b>${e.num} ${e.san}</b> (${e.side}, ${CLS[e.cls].label}) — ${e.expl} ${pickJ(['Gue akuin bagus... tapi gue udeh liat dari 10 langkah sebelumnye, cuma males ngomong.','Langkah begini mah gue mainin sambil merem. Tapi buat komputer, lumayan lah.','Jangan kagum dulu, ini cuma kalkulator yang lagi beruntung.','Kalo lu yang maen, pasti lu kagak kepikiran. Ngaku aje.'],'judi_rekap_cakep')}`));
+  }else{if(J.endClips)J.endClips.push('judi_rekap_gakbrilian');out.push(`<b>✨ Langkah brilian:</b> kagak ada sama sekali. Dua-duanye maen kayak pegawai kelurahan: aman, lempeng, ngebosenin.`);}
   // rangkaian skak menjelang akhir (atau semua skak kalau sedikit)
   const checks=H.map((e,i)=>({e,i})).filter(x=>x.e.check);
   if(checks.length){
@@ -2888,25 +2929,29 @@ function jRecap(res,why){
     const cw=checks.filter(x=>x.e.color==='w').length,cb=checks.length-cw;
     out.push(`<b>⚔️ Urusan skak:</b> Putih ngasih skak ${cw}x, Hitam ${cb}x.`);
     if(res!=='d'&&why.includes('skakmat')&&lastRun.length){
-      out.push(`• Jalan skak penentu: <b>${lastRun.map(e=>e.num+' '+e.san).join(' → ')}</b>. ${lastRun.map(e=>e.expl).slice(-1)[0]} ${pick(['Skak-skak begini mah murid TK gue juga bisa liat.','Raje yang kena mat itu kayak orang ditagih utang: kabur ke pojok, ketangkep juga.','Gue udeh tau bakal mat dari tadi. Kenapa kagak bilang? Biar seru aje.'])}`);
+      out.push(`• Jalan skak penentu: <b>${lastRun.map(e=>e.num+' '+e.san).join(' → ')}</b>. ${lastRun.map(e=>e.expl).slice(-1)[0]} ${pickJ(['Skak-skak begini mah murid TK gue juga bisa liat.','Raje yang kena mat itu kayak orang ditagih utang: kabur ke pojok, ketangkep juga.','Gue udeh tau bakal mat dari tadi. Kenapa kagak bilang? Biar seru aje.'],'judi_rekap_mat')}`);
     }else{const big=checks.slice(-2).map(x=>x.e);
-      out.push(`• Skak terakhir: <b>${big.map(e=>e.num+' '+e.san).join(', ')}</b>. ${pick(['Skak doang, kagak ada hasilnye. Kayak janji kampanye.','Ngagetin doang, ujung-ujungnye zonk.','Skak sih skak, tapi rajanye santai aje kayak di pantai.'])}`);}
-  }else out.push(`<b>⚔️ Skak:</b> kagak ada yang berani ngasih skak sekali pun. Pengecut dua-duanye.`);
+      out.push(`• Skak terakhir: <b>${big.map(e=>e.num+' '+e.san).join(', ')}</b>. ${pickJ(['Skak doang, kagak ada hasilnye. Kayak janji kampanye.','Ngagetin doang, ujung-ujungnye zonk.','Skak sih skak, tapi rajanye santai aje kayak di pantai.'],'judi_rekap_skak')}`);}
+  }else{if(J.endClips)J.endClips.push('judi_rekap_gakskak');out.push(`<b>⚔️ Skak:</b> kagak ada yang berani ngasih skak sekali pun. Pengecut dua-duanye.`);}
   // blunder paling parah
   const bl=H.filter(e=>e.cls==='blunder'||e.cls==='mistake');
   if(bl.length){const w=bl.find(e=>e.cls==='blunder')||bl[0];
-    out.push(`<b>🤡 Langkah paling bego:</b> <b>${w.num} ${w.san}</b> (${w.side}). Harusnya gini lo: <b class="best">${w.bestSan||'?'}</b>. ${pick(['Ini mah bukan blunder, ini sedekah.','Kalo gue jadi komputernye, gue uninstall diri sendiri.','Gue ampe keselek kopi liat langkah ini.'])}`);}
-  if(why.includes('WAKTU'))out.push(`<b>⏰ Kalah waktu!</b> ${pick(['Mikir lama-lama ujungnye kalah juga. Persis kayak lu milih menu di warteg.','Jam itu buat diliat, bukan buat pajangan dinding.','Kelamaan bengong, kayak nunggu balesan chat gebetan.'])}`);
-  out.push(`<i>${pick(['Udah, segitu aje kuliah dari gue. Bayarnye pake gorengan, jangan lupa.','Kalo masih kagak ngerti, berarti masalahnye di lu, bukan di penjelasan gue.','Catet semua, besok ulangan. Yang dapet nilai jelek, nyapu pos ronda.'])}</i>`);
+    out.push(`<b>🤡 Langkah paling bego:</b> <b>${w.num} ${w.san}</b> (${w.side}). Harusnya gini lo: <b class="best">${w.bestSan||'?'}</b>. ${pickJ(['Ini mah bukan blunder, ini sedekah.','Kalo gue jadi komputernye, gue uninstall diri sendiri.','Gue ampe keselek kopi liat langkah ini.'],'judi_rekap_bego')}`);}
+  if(why.includes('WAKTU'))out.push(`<b>⏰ Kalah waktu!</b> ${pickJ(['Mikir lama-lama ujungnye kalah juga. Persis kayak lu milih menu di warteg.','Jam itu buat diliat, bukan buat pajangan dinding.','Kelamaan bengong, kayak nunggu balesan chat gebetan.'],'judi_rekap_waktu')}`);
+  out.push(`<i>${pickJ(['Udah, segitu aje kuliah dari gue. Bayarnye pake gorengan, jangan lupa.','Kalo masih kagak ngerti, berarti masalahnye di lu, bukan di penjelasan gue.','Catet semua, besok ulangan. Yang dapet nilai jelek, nyapu pos ronda.'],'judi_tutup')}</i>`);
   return `<div class="j-recap"><div class="j-recap-h">📝 Ringkasan Prof. Bejo</div>${out.join('<br>')}</div>`;
 }
 function jEnd(res,why){
   J.over=true;J.running=false;J.thinking=null;clearTimeout(J.timer);clearInterval(J.ticker);J.view=null;jRender();jSyncCtrl();jClockRender();
+  J.endClips=[];   // urutan rekaman Prof buat ringkasan akhir
   const tag=res==='d'?'REMIS 🤝':res==='w'?'PUTIH MENANG ⬜':'HITAM MENANG ⬛';
   const acc=c=>{const a=J.hist.filter(e=>e.color===c).map(e=>e.acc);return a.length?(a.reduce((x,y)=>x+y,0)/a.length).toFixed(1):'—';};
   const cnt=(c,k)=>J.hist.filter(e=>e.color===c&&e.cls===k).length;
   let money='';
   if(J.bet){
+    if(J.bet.side===res)J.endClips.push('judi_cuan_01');
+    else J.endClips.push(J.bet.amt>=50000000?'judi_boncos_agya':JW.uang<5000?'judi_boncos_bokek':'judi_boncos_01');
+    if(J.bet.amt>=50000000||JW.utang>=1000000)J.endClips.push(J.bet.amt>=50000000?(J.bet.side===res?'judi_omel_menang':'judi_omel_kalah'):(J.bet.side===res?'':'judi_omel_ilang'));
     if(J.bet.side===res){const win=Math.round(J.bet.amt*J.bet.rate);JW.uang+=win;JW.menang++;SFX.mate();
       money=`<div class="j-cuan">🤑 CUAN! Taruhan ${J.bet.label} lu jadi <b>${rp(win)}</b> (${setara(win)}). Jangan sombong, ini cuma hoki. Traktir gorengan se-pos ronda!</div>`;}
     else{JW.kalah++;SFX.lose();
@@ -2918,7 +2963,7 @@ function jEnd(res,why){
       money+=`<div class="j-omel">🗯️ <b>MAKANYA TARUHAN JANGAN GEDE!</b> ${won
         ?(big?`Iye lu menang, tapi itu cuma hoki. Besok kalah, Agya-nye beneran ditarik leasing.`:`Menang sih, tapi utang lu masih ${rp(JW.utang)}.`)
         :(big?`Mobil Agya melayang! Sekarang lu ke mane-mane jalan kaki, ngojek juga kagak mampu.`:`Duit lu ilang lagi.`)}
-        ${debt?` Utang lu sekarang <b>${rp(JW.utang)}</b>. ${pick(['Bini lu udeh packing baju ke rumah mertua.','Debt collector Bang Jampang udeh nongkrong depan pager.','Pak RT udeh nempel nama lu di papan pengumuman.','Tiap ada yang ngetok pintu, lu pura-pura kagak di rumah.'])}`:''}</div>`;
+        ${debt?` Utang lu sekarang <b>${rp(JW.utang)}</b>. ${pickJ(['Bini lu udeh packing baju ke rumah mertua.','Debt collector Bang Jampang udeh nongkrong depan pager.','Pak RT udeh nempel nama lu di papan pengumuman.','Tiap ada yang ngetok pintu, lu pura-pura kagak di rumah.'],'judi_utang')}`:''}</div>`;
     }
     saveJW();
   }
@@ -2933,6 +2978,7 @@ function jEnd(res,why){
     ${jRecap(res,why)}
     <div>Pelajaran dari gue: perhatiin langkah yang dapet label <b style="color:#ca3431">Blunder</b> & <b style="color:#e58f2a">Kesalahan</b> di catatan langkah — di situ ada panah ijo "harusnya gini lo".</div>`);
   J.endProf.text=$('#jText').innerHTML;J.endProf.head=$('#jVerdict').innerHTML;
+  profPlay(J.endClips.filter(Boolean).concat('judi_pelajaran_01'),true,()=>J.hist.length);
   $('#jWallet').innerHTML=`💰 ${rp(JW.uang)}${JW.utang?` <span class="utang">• Utang ${rp(JW.utang)}</span>`:''}`;
   $('#jAgain').hidden=false;
 }
@@ -2941,7 +2987,7 @@ function openJudi(){
   $('#judi').classList.add('show');$('#jAgain').hidden=true;jNewGame();
 }
 function closeJudi(){
-  J.gid++;J.running=false;J.thinking=null;clearTimeout(J.timer);clearInterval(J.ticker);$('#judi').classList.remove('show');
+  profStop();J.gid++;J.running=false;J.thinking=null;clearTimeout(J.timer);clearInterval(J.ticker);$('#judi').classList.remove('show');
   const sp=$('#splash');sp.classList.remove('hide');void sp.offsetWidth;sp.classList.remove('out');
 }
 $('#jClose').onclick=closeJudi;
